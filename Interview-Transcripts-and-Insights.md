@@ -14,7 +14,7 @@ Potential Questions/conversation topics:
 * What made you feel connected when you made the move to Australia? 
 * How did you grow support networks in your new country?
 * What activities, strategies, or resources did you use to combat loneliness and/or build a new support network?
-* Were you experiencing any barriers to these activities, strategies, or resources? 
+* Did you experience any barriers when engaging in these activities, strategies, or resources?
 * How did you overcome those barriers? 
 * Are there any resources you wish you knew about or had access to when you first moved that would have alleviated feelings of loneliness? 
 * What advice would you give to other immigrant parents who have recently moved to their new country? 
