@@ -7,7 +7,7 @@ These interview questions aim to understand their perspective growing up and how
 1. Did you notice any changes in how your parents interacted with each other, you, or the community? (If the interviewee did not move to Australia when their parents did, ask them to compare it when they go back to where the parents moved from)
 1. Did you observe your parents face any barriers while trying to access resources or build new social connections?
 1. Were there times when you felt like you had to bridge the gap between your parents and the new culture they were adjusting to? 
-1. What challenges do your parents face when adjusting to a new culture or environment?
+1. What challenges did your parents face when adjusting to a new culture or environment?
 1. How did your parents’ cultural background influence how your family adapted to living in a new country?
 1. Did your parents' social connections (or lack thereof) impact your own social life or friendships?
 1. Were you involved in helping your parents navigate social systems like schools or community organisations in the new country?
