@@ -1,34 +1,35 @@
+# Desk Research
 Immigrant parents often face unique and layered challenges that lead to social isolation and loneliness. This issue is compounded by factors such as language barriers, cultural differences, economic constraints, and a lack of social support. These topics do not exist in isolation but are deeply interconnected, collectively shaping the design of any intervention aimed at addressing this issue. 
 
-### 1. Cultural and Language Barriers
+## Cultural and Language Barriers
 
 Cultural and linguistic differences are primary contributors to loneliness among immigrant parents. Research shows that these barriers prevent individuals from fully integrating into their new communities. Language difficulties can impede everyday interactions, limit access to essential services, and exacerbate feelings of isolation. A study on the social integration of immigrants in the UK found that language proficiency is directly correlated with the ability to build social connections and access community services. Immigrant parents who do not speak the local language are less likely to participate in social activities, which leaves them feeling excluded [1]. They often come from societies with close-knit familial or community structures that may not be replicated in their new countries. This cultural disconnect adds to the sense of alienation. In many cultures, child-rearing is a collective responsibility shared among extended family members. In Australia, where individualism is more prevalent, immigrant parents may struggle with the absence of such support systems [2]. 
 
-### 2. Impact of Loneliness on Mental Health
+## Impact of Loneliness on Mental Health
 
 The emotional toll of loneliness among immigrant parents is profound, often leading to adverse mental health outcomes such as depression, anxiety, and chronic stress. A cross-sectional study on loneliness in mothers in Japan highlighted that loneliness and social isolation significantly increase the risk of postpartum depression [3]. Immigrant parents who lack the social networks available to native-born parents experience greater psychological strain, which can affect their ability to cope with the demands of parenting.
 
 Further evidence comes from a study on immigrant parents in Canada, where researchers found that the lack of emotional and social support leads to higher stress levels and poor mental health outcomes [2]. This is particularly relevant for parents from low-income backgrounds, as financial stress further limits their ability to engage in social activities and access mental health resources. These parents may also face stigmatisation in their communities for expressing mental health concerns, which prevents them from seeking help [3].
 
-### 3. Economic Constraints and Accessibility
+## Economic Constraints and Accessibility
 
 Economic challenges are a significant factor contributing to the loneliness experienced by immigrant parents. Financial strain often limits their ability to participate in social activities, access childcare, or engage with community support groups. Research from the Journal of Immigrant and Minority Health highlights that immigrant families, especially those from lower socioeconomic backgrounds, are more likely to experience social isolation due to their inability to afford activities that promote social engagement [4].
 
 Additionally, immigrant parents frequently prioritise financial survival over socialisation, which compounds their sense of isolation [1]. For many immigrant parents, the cost of childcare services also becomes a barrier to social interaction, as they are unable to attend community events without reliable childcare. Affordability and accessibility thus become crucial design considerations for any intervention aimed at reducing parenthood loneliness, particularly in immigrants.
 
-### 4. Challenges in Building Social Networks
+## Challenges in Building Social Networks
 
 Immigrant parents often struggle to establish local social networks due to a lack of familiarity with local customs and social structures. They may lack extended family nearby and may feel hesitant to participate in local events due to cultural differences or perceived exclusion [5]. This creates a significant gap in social support, leaving immigrant parents to navigate the challenges of parenting without the community networks that can provide emotional and practical assistance.
 
 Many immigrant parents rely on transnational connections (i.e., relationships with family members abroad) for emotional support. While these connections are valuable, they do not provide the required support that local networks offer [2]. This gap highlights the need for interventions that help immigrant parents establish local social networks. The study by Salway et al. on the experiences of families in the UK found that community hubs and peer support networks play a crucial role in reducing loneliness, as they offer a space for parents to connect with others who share similar cultural experiences [1].
 
-### 5. Role of Technology in Alleviating Loneliness
+## Role of Technology in Alleviating Loneliness
 
 Technology can play a pivotal role in alleviating loneliness among immigrant parents, particularly when designed to address their unique challenges. Mobile apps and online communities provide flexible and scalable platforms for users to connect with peers, access resources, and participate in social activities [6]. Applications like Mush and Peanut are examples of technology that helps parents make connections based on location and shared interests [7, 8]. However, these platforms often fail to address the specific needs of immigrant parents, such as multilingual support and cultural adaptability.
 
 Research by Lederman suggests that while technological solutions are useful, they cannot fully replace the depth of human connection offered by in-person interactions [9]. This implies that a hybrid approach, combining digital and in-person interventions, could be an effective way to address loneliness. For immigrant parents, this means that while digital platforms can provide initial support, they must be complemented by community events or local social groups that foster genuine relationships.
 
-### 6. Social Support and Peer Networks
+## Social Support and Peer Networks
 
 Studies have shown that immigrant parents who participate in peer support groups, whether online or in person, experience lower levels of loneliness and improved mental health outcomes [1]. These networks provide a sense of belonging and emotional validation, which is crucial for combating feelings of isolation. Community hubs that offer culturally sensitive support are particularly effective in reducing loneliness. Research from a study on immigrant families in Quebec found that community organisations that cater to specific cultural groups help bridge the gap between immigrant parents and their new social environment [2]. These hubs not only provide practical support but also foster a sense of shared experience, which is essential for building strong social connections.
 
