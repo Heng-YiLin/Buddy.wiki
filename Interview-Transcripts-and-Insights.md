@@ -18,4 +18,4 @@ Potential Questions/conversation topics:
 * How did you overcome those barriers? 
 * Are there any resources you wish you knew about or had access to when you first moved that would have alleviated feelings of loneliness? 
 * What advice would you give to other immigrant parents who have recently moved to their new country? 
-* Have you observed any parenthood changes between where you moved from?  
+* Have you observed any parenthood changes between where you moved from? (Have you observed any changes in parenting and parenthood since moving to your new country?) 
