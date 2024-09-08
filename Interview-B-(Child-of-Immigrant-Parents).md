@@ -2,7 +2,7 @@
 ## Interview Insights
 
 * Children play a strong role in helping parents form connections. Children provide a mutual topic that brings parents together. Schools can be a great place to meet other parents and provide a sense of community.
-* One of the biggest struggles for immigrant families is not having an extended family network to provide support. It can take a long time to form deep friendships, so immigrant parents may have less support when it comes to raising their children. E.g. there are no grandparents to babysit the children if required.
+* One of the biggest struggles was not having an extended family network to provide support. It can take a long time to form deep friendships, so immigrant parents may have less support when it comes to raising their children. E.g. there are no grandparents to babysit the children if required.
 * Cultural hostility can be a large barrier that blocks immigrants from feeling integrated into the community and may hinder them from feeling confident enough to fully integrate into their new society. Additionally, sticking to communities of other immigrants from their home country can also be a barrier for immigrant parents to connect with their new community.
 * If people move to a new country for work, their connections may be confined to professional relationships. Whilst they may appear busy and connected, they lack ‘proper’ friendships and emotional connections beyond workplace acquaintances.
 
