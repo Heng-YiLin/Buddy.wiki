@@ -8,22 +8,22 @@ While their parents managed to form some social connections, the interviewee men
 The interview has provided an understanding that children do not necessarily play the role of supporting their parent's social connection but more in helping their families navigate a new culture, emphasising the importance of parental and child resilience in adapting to a new culture.
 
 ## Themes and quotes identified: 
-1. Social Belonging 
+**Social Belonging **
 * "_They'll talk a lot more to like their neighbours, to like people down the street, to like store owners and things like that. It'll be very familiar, almost like everyone knows each other, which they obviously do. But in Australia, it's not the same, and I don't think it's because of them._"
 * "_They come from a very, you know, community-based culture and Australia just doesn't have that same. So they're not as chatty with like neighbours and community, although they sort of try every now and then, my dad more than my mom. But there's still a bit of a disconnect between like them and their community, as like compared to their connection to their community in India._"
-1. Language Barrier 
+**Language Barrier **
 * “_The biggest one for my dad, anyways, would be not being fluent in English... it’s a massive barrier_.”
 * “_They had to start from scratch here, which is obviously a lot harder than having something established._”
-1. Mediating cultural diffferences
+** Mediating cultural diffferences**
 * “_You will always play that role of bridging the gap, whether it’s something small like filling a form... or something big like talking to government officials_.”
 * “_It just makes it easier if their kids are there because it just makes it easier to bridge that gap._”
-1. Racism and Cultural isolation
+** Racism and Cultural isolation**
 * “_A big barrier would be getting over the racism that was very much present in Australia, and still is to this day._”
 * “_They were fighting on two different fronts... no home base, no family... and being a minority in that society._”
-1. Advocating 
+**Advocating **
 * “_I’m more aware of the hidden systems around us like race, class, gender, and politics... It’s given me the courage to call things out._”
 * “_I’m less likely to tolerate injustices, no matter how minor or major they may be._”
-1. Social Networks 
+**Social Networks **
 * “_My dad’s never had any issues with forming friendships... He’s been good at doing it himself_.”
 * “_Connections and friendships are something someone needs to make by themselves._”
  
