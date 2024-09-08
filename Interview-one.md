@@ -1,3 +1,33 @@
+## Summary
+This interview provided valuable insight into the challenges and experiences immigrant parents face, as seen through the lens of their child. The six themes formed from the interview offer a perspective on the impact of immigration on social integration and cultural adaptation on the parents and the child's experiences. 
+
+Language barriers and cultural differences were major obstacles for the interviewee's parents in building social connections. They often played a crucial role in bridging the gap between their parents and Australian culture, mainly assisting with language-related tasks and navigating social systems. Interestingly, the interviewee described how, by witnessing the challenges related to racism and cultural biases their parents faced, they developed a stronger awareness of societal structures and injustices. This empowered them to confront discriminatory behaviour and advocate for themselves and their family.
+
+While their parents managed to form some social connections, the interviewee mentioned how the father could make connections more quickly than the mother, but most of their social connections remained within their cultural heritage. Although from the interview it's unclear why this is, some insights provide speculation on a few possible reasons, such as comfort and familiarity, preserving cultural identity, social networks and support, and language barriers.
+
+The interview has provided an understanding that children do not necessarily play the role of supporting their parent's social connection but more in helping their families navigate a new culture, emphasising the importance of parental and child resilience in adapting to a new culture.
+
+## Themes and quotes identified: 
+1. Social Belonging 
+* "_They'll talk a lot more to like their neighbours, to like people down the street, to like store owners and things like that. It'll be very familiar, almost like everyone knows each other, which they obviously do. But in Australia, it's not the same, and I don't think it's because of them._"
+* "_They come from a very, you know, community-based culture and Australia just doesn't have that same. So they're not as chatty with like neighbours and community, although they sort of try every now and then, my dad more than my mom. But there's still a bit of a disconnect between like them and their community, as like compared to their connection to their community in India._"
+1. Language Barrier 
+* “_The biggest one for my dad, anyways, would be not being fluent in English... it’s a massive barrier_.”
+* “_They had to start from scratch here, which is obviously a lot harder than having something established._”
+1. Mediating cultural diffferences
+* “_You will always play that role of bridging the gap, whether it’s something small like filling a form... or something big like talking to government officials_.”
+* “_It just makes it easier if their kids are there because it just makes it easier to bridge that gap._”
+1. Racism and Cultural isolation
+* “_A big barrier would be getting over the racism that was very much present in Australia, and still is to this day._”
+* “_They were fighting on two different fronts... no home base, no family... and being a minority in that society._”
+1. Advocating 
+* “_I’m more aware of the hidden systems around us like race, class, gender, and politics... It’s given me the courage to call things out._”
+* “_I’m less likely to tolerate injustices, no matter how minor or major they may be._”
+1. Social Networks 
+* “_My dad’s never had any issues with forming friendships... He’s been good at doing it himself_.”
+* “_Connections and friendships are something someone needs to make by themselves._”
+ 
+## Transcript 
 1
 00:00:03.380 --> 00:00:04.989
 Nisha Vashist: Cool, it's recording. So
