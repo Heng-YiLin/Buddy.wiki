@@ -1,37 +1,45 @@
-Common Themes:
-Cultural Barriers:
+# Common Themes:
+## Cultural Barriers:
 
 All interviewees highlighted difficulties in adapting to a new culture, including struggles with language and cultural differences. This limited their ability to integrate into local communities.
 Nisha and Lonni noted racism and cultural hostility as factors that made integration difficult.
-Language Barriers:
+
+## Language Barriers:
 
 Language was a significant challenge for all three interviewees, which limited their social connections and created feelings of isolation.
 Henry felt powerless due to his poor English skills, and Nisha and Lonni also mentioned language issues in connecting with others.
-Social Isolation:
+
+## Social Isolation:
 
 Nisha and Lonni relied on their familiar cultural groups to foster social connections, while Henry struggled with loneliness due to his inability to integrate.
 Lonni’s children acted as a bridge for social connections with other Australian families, a rare instance of cross-cultural interaction.
-Employment and Financial Barriers:
+
+## Employment and Financial Barriers:
 
 Financial struggles were a key theme, particularly due to the devaluation of foreign degrees and difficulties finding work that matched their skills.
 Henry had to travel back to Asia to find work, which created family disconnect, while Lonni and Nisha also faced employment difficulties in their new country.
-Support Networks:
+
+## Support Networks:
 
 Technology (e.g., Facebook for Nisha) was used as a tool to maintain connections with their home countries, but local support systems were often lacking or inaccessible.
 Lonni and Henry both benefited from classes or congregations that helped them feel more grounded, but overall, support networks were insufficient.
-Key Insights for Design:
-Cultural and Language Integration Support:
+
+# Key Insights for Design:
+## Cultural and Language Integration Support:
 
 Designing features that provide language learning and translation tools, as well as cultural education, could ease the transition and reduce social isolation.
-Multicultural Community Building:
+
+## Multicultural Community Building:
 
 Fostering social networks that promote cross-cultural interactions, such as community hubs or digital platforms that bring immigrant parents together with local families, can help overcome cultural barriers.
 Career Support and Financial Assistance:
 
 Integrating career support services, including recognition of foreign qualifications and job placement services, would help address financial stress and isolation.
-Local vs. Remote Support Systems:
+
+## Local vs. Remote Support Systems:
 
 While immigrants use technology to maintain connections back home, there’s a need for local platforms that can connect them with support systems and resources in their new country.
-Parental Support:
+
+## Parental Support:
 
 Offering solutions that cater to the needs of immigrant parents, such as affordable childcare or peer support groups, would help address concerns around social isolation and reliance on familiar cultural circles.
