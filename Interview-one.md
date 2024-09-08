@@ -1,5 +1,3 @@
-WEBVTT
-
 1
 00:00:03.380 --> 00:00:04.989
 Nisha Vashist: Cool, it's recording. So
