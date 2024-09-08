@@ -1,5 +1,5 @@
 
-##Interview 1 Insights
+## Interview 1 Insights
 
 * Children play a strong role in helping parents form connections. Children provide a mutual topic that brings parents together. Schools can be a great place to meet other parents and provide a sense of community.
 * One of the biggest struggles for immigrant families is not having an extended family network to provide support. It can take a long time to form deep friendships, so immigrant parents may have less support when it comes to raising their children. E.g. there are no grandparents to babysit the children if required.
