@@ -1,10 +1,10 @@
 ## Interview Insights
 
-* **Language is a key barrier -** not having a strong grasp on the language in your new country is a significant isolating factor. 
+* ** Language is a key barrier -** not having a strong grasp on the language in your new country is a significant isolating factor. 
 
 * ** Technology then vs now -** technology has a transformational power to connect people, especially those who have moved overseas and are feeling lonely. Having the ability to facetime or send photos would have made a huge difference 
 
-* **Prejudice -** another barrier faced by immigrant parents (and families). Can make it very difficult to feel welcome in your new country.
+* ** Prejudice -** another barrier faced by immigrant parents (and families). Can make it very difficult to feel welcome in your new country.
 
 ## Considerations
 
