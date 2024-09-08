@@ -1,6 +1,3 @@
-Interview Transcripts and Insights here :)
-
-
 **Potential Interview Questions**
 
 Introduction: This interview is being conducted for the course DECO 3500. My team and I are investigating loneliness experienced by immigrant parents. In this interview, I will be asking questions about this topic. Please feel free to skip a question or end the interview at any time. 
