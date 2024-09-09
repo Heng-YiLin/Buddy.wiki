@@ -1,5 +1,7 @@
 # Theme and summary:
 
+***
+
 Motivation: motivated by a desire for better educational and quality-of-life opportunities for her children and to experience a new culture.
 
 Challenges: primary challenges included language barriers, financial constraints, and the distance from family back in Taiwan.
@@ -8,8 +10,21 @@ Strategies: She proactively sought out language classes which allowed groups of 
 
 Support Networks: Built her support network through proactive engagement in community events and volunteering, which helped mitigate her loneliness.
 
+**Language Barrier**
+* "For us the biggest challenge was the language as we only had little foundation in English."
+* "Yes, because I was not as fluent in English and lacked in networks, my kids had to be a lot more independent early on"
+* "I felt quite lonely and helpless, especially at the beginning as my English were terrible"
+**Financial Barrier**
+* "financial was also another major difficulties for me as i had to look after my kids and go to classes"
+**Technological Barrier**
+* "I'm not proficient with technology either."
+**Social Belonging
+* "people who also in the same situation as me hence these english lesson were helpful"
+* "Finding a Taiwanese community was a huge comfort. It made me feel like I had a piece of home here. "
+
 
 # Transcript:
+***
 **Interviewer: thank you for joining us today. To start off, could you tell me a little about your experience moving to a new country? What motivated you to move?**
 
 Of course. Moving to Australia was a big step for us. My husband and I had always dreamed of living abroad as we believed it would provide our kids a better future. We were also motivated by the chance to experience a different culture, provide better education, and also to improve our quality of life. As we believe the future in Asia was not as good. 
@@ -56,6 +71,7 @@ participate in local events and stay connected with people from your home countr
 **Interviewer: Have you observed any changes in parenthood since moving to your new country?**
 
 Yes, because I was not as fluent in English and lacked in networks, my kids had to be a lot more independent early on, they were the main translator and had to solve most of the daily life conflicts themselves. I did not know the culture here and had to rely on my children to explain how things worked.
+
 Interviewer: Thank you so much for sharing your experiences,  . It’s been insightful to hear about your journey and how you’ve navigated the challenges of moving to a new country.
 
 Thank you for having me. It’s been a pleasure to share my story.
