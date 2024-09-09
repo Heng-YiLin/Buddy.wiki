@@ -6,11 +6,23 @@
 * Cultural hostility can be a large barrier that blocks immigrants from feeling integrated into the community and may hinder them from feeling confident enough to fully integrate into their new society. Additionally, sticking to communities of other immigrants from their home country can also be a barrier for immigrant parents to connect with their new community.
 * If people move to a new country for work, their connections may be confined to professional relationships. Whilst they may appear busy and connected, they lack ‘proper’ friendships and emotional connections beyond workplace acquaintances.
 
-## Considerations 
+## Design Considerations 
 
 * A potential platform could incorporate the ability for users to form cross-cultural connections → this may help them create connections outside of immigrant communities.
 * An application for immigrant parents could be installed in schools, given the insight that children can be a catalyst for fostering connections between parents.
 * Community guidelines and culturally informed design would be vital when designing for immigrant parents. Prioritising these elements, as well as user safety would aim to limit any hostility which unfortunately continues to be experienced by immigrants.
+
+## Key Quotes 
+
+* “So I think having us as children and then connecting to other parents through us, whether it was within a work context or then once we started school, I think that was a massive, way for them to connect and develop relationships.”
+
+* "They moved into a situation where they were surrounded by a community, which was a German community, because they had moved from Germany to Australia, and so they were actually quite well connected within that German community. But it was also, in a sense, insular, because all the connections that they made when they arrived were within that German community."
+
+* "it's hard as a young child to be aware of what your parents are going through"
+
+* " I don't think I was acutely aware of how different my family was until different events occurred."
+
+
 
 ## Transcript
 
@@ -31,13 +43,7 @@ You would just be thinking, why did I bring my children here, and why did I move
 Q4:  **Were there times when you felt like you had to bridge the gap between your parents, or in this case, more so your mother, and the new culture that she was adjusting to?**
 
 Speaker 2
-Definitely. But in exactly all the different little ways, I couldn't really, like, it was that's a tricky question.
-
-Speaker 1
-It's okay if you can't remember.
-
-Speaker 2
-No. In certain ways because I was born in Australia and grew up, I and grew up in Australia and went to preschool and primary school in a very Australian context, I didn't even I don't think I was acutely aware of how different my family was until different events occurred. For example, when I started school in grade 1, I had really no idea that my lifestyle at home was so very different compared to different children. And I wasn't even aware of it in the sense that my parents also, I guess, sheltered me from the fact that I was not quite like all the other kids. First of all, I didn't learn English until I was, um, in kindergarten because I learned English while my parents sat me in front in front of play school before I had to start school so I started learning English a little bit more. And by the time I got to school, like, it wasn't it was nobody would have known that I came from a different background, which was very fortunate for me because integration into school was very easy for me. But for example, when I had my first birthday party, I still remember that my mom who came from, like, this German background where you do a lot of baking and a lot of, um, you make everything yourself, and you spend a lot of time, you know, with patisserie work and all the rest of it. She planned this birthday party, and she baked for weeks and produced all these amazing little cakes. And, you know, probably if you walked into an in a into a bakery these days, you would find all the sorts of beautiful pastries that she had made. But she did all of this and put it out for the 10 kids that we had invited for my birthday. But they all looked at it and just went, oh, we don't know this.
+Definitely. But in exactly all the different little ways, I couldn't really, like, it was a tricky question. In certain ways because I was born in Australia and grew up, I and grew up in Australia and went to preschool and primary school in a very Australian context, I didn't even I don't think I was acutely aware of how different my family was until different events occurred. For example, when I started school in grade 1, I had really no idea that my lifestyle at home was so very different compared to different children. And I wasn't even aware of it in the sense that my parents also, I guess, sheltered me from the fact that I was not quite like all the other kids. First of all, I didn't learn English until I was, um, in kindergarten because I learned English while my parents sat me in front in front of play school before I had to start school so I started learning English a little bit more. And by the time I got to school, like, it wasn't it was nobody would have known that I came from a different background, which was very fortunate for me because integration into school was very easy for me. But for example, when I had my first birthday party, I still remember that my mom who came from, like, this German background where you do a lot of baking and a lot of, um, you make everything yourself, and you spend a lot of time, you know, with patisserie work and all the rest of it. She planned this birthday party, and she baked for weeks and produced all these amazing little cakes. And, you know, probably if you walked into an in a into a bakery these days, you would find all the sorts of beautiful pastries that she had made. But she did all of this and put it out for the 10 kids that we had invited for my birthday. But they all looked at it and just went, oh, we don't know this.
 
 And she did, and the food was amazing, but it wasn't Cheerios and fairy bread. And so these Australian kids came from my birthday party, had this amazing opportunity to eat, but they didn't because they just thought it was all strange and weird. And all they really wanted was Cheerios and fairy bread. So I still remember mom saying that she just ended up throwing it all into the bin, and she learnt her lesson. And the next time she did a birthday party, it was very different.
 But that sort of still sticks with me as like a classic cultural clash. So, yep, that I think might answer that question.
@@ -74,6 +80,6 @@ Um, yet you would happily go and have a drink with them after work or share stor
 
 And I think once they connected with families And other parents. And other with other parents that had children at a similar age level, it became easier for them to socialize because they then began to socialize. I remember we would have barbecues, and we would do different things. And all the kids would play, and the parents would be together. And I think at that point, they felt that they had become more integrated and more supported.
 
-And I still remember, like, one of I I would I remember going and staying with one of these families when my brother was born. So and they and vice versa, they did the same for when their next child was born. So I think children have an amazing, um, potential to connect people. And I think that connection, that having young children connect with each other and then being able to connect with the parents Mhmm. Is actually an amazing sort of network that lets you build from there.
+And I still remember, like, one of I would I remember going and staying with one of these families when my brother was born. So and they and vice versa, they did the same for when their next child was born. So I think children have an amazing, um, potential to connect people. And I think that connection, that having young children connect with each other and then being able to connect with the parents Mhmm. Is actually an amazing sort of network that lets you build from there.
 
 Because no matter where you're from or, um, what your circumstances are, if you have children who are going through, you know, either not sleeping through the night or who are teething or who, uh, just saying to walk, or if you're at that similar level and you know, even if you don't have any culture context, it's all pretty much the same and you're able to connect irrespective of your background. So I think having us as children and then connecting to other parents through them, whether it was within their work context or then once we started school, I think that was a massive, um, way for them to connect and develop relationships.
