@@ -6,15 +6,19 @@
 
 * **Prejudice -** another barrier faced by immigrant parents (and families). Can make it very difficult to feel welcome in your new country.
 
-## Key Quotes
+## Quotes and Themes
 
-_* “It was in one respect difficult to find my feet here in Australia because my English wasn't too good. I just had school English.”_
 
-_* "The Australian connection, I had to build up myself. And that connection came after a few years when we had the 2 children."_
+### Children's power to connect their parents
+* "The Australian connection, I had to build up myself. And that connection came after a few years when we had the 2 children."
 
-_* "The other neighbours were all Australian. They were very distant in the beginning."_
+### Feeling Isolated
+* "The other neighbours were all Australian. They were very distant in the beginning."
+* “It was in one respect difficult to find my feet here in Australia because my English wasn't too good. I just had school English.”
 
-_* "And so it was a very active life, so I really didn't feel too lonely because I didn't have time to."_
+
+### Time poor
+* "And so it was a very active life, so I really didn't feel too lonely because I didn't have time to."
 
 
 ## Transcript
