@@ -1,9 +1,9 @@
 # Themes and insight
 Motivation: motivation stemmed from a previous positive experience studying in Australia and a desire for a better lifestyle.
 
-Challenges: faced difficulties related to loneliness, frequent travel back to Asia, and balancing work with the need to build a social network.
+Challenges: faced loneliness due to distance with family as they couldn't adapt and find financial footing in Australia, frequent travel back to Asia, and balancing work with the need to build a social network.
 
-Adaptation Strategies: He addressed loneliness by staying connected with family through technology and flying back as often as possible. He also leveraged work and local Asian communities to build connections.
+Adaptation Strategies: He addressed loneliness by staying connected with family through technology and flying back as often as possible. He also had some work connections and participated in local Asian communities to build connections.
 
 Support Networks: social network grew through work relationships, Asian community events, and his wife’s efforts, which helped the family adjust to their new environment.
 
