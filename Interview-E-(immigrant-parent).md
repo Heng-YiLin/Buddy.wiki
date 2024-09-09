@@ -14,11 +14,14 @@ Support Networks: Built her support network through proactive engagement in comm
 * "For us the biggest challenge was the language as we only had little foundation in English."
 * "Yes, because I was not as fluent in English and lacked in networks, my kids had to be a lot more independent early on"
 * "I felt quite lonely and helpless, especially at the beginning as my English were terrible"
+
 **Financial Barrier**
 * "financial was also another major difficulties for me as i had to look after my kids and go to classes"
+
 **Technological Barrier**
 * "I'm not proficient with technology either."
-**Social Belonging
+
+**Social Belonging**
 * "people who also in the same situation as me hence these english lesson were helpful"
 * "Finding a Taiwanese community was a huge comfort. It made me feel like I had a piece of home here. "
 
