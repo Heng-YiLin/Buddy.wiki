@@ -16,15 +16,15 @@
 
 ### Children have the power to connect parents 
 
-* _ “So I think having us as children and then connecting to other parents through us, whether it was within a work context or then once we started school, I think that was a massive, way for them to connect and develop relationships.”_
+* “So I think having us as children and then connecting to other parents through us, whether it was within a work context or then once we started school, I think that was a massive, way for them to connect and develop relationships.”_
 
-* _ "It's hard as a young child to be aware of what your parents are going through"_
+* "It's hard as a young child to be aware of what your parents are going through"_
 
 ### Connection to home culture 
-* _ "They moved into a situation where they were surrounded by a community, which was a German community, because they had moved from Germany to Australia, and so they were actually quite well connected within that German community. But it was also, in a sense, insular, because all the connections that they made when they arrived were within that German community."_
+* "They moved into a situation where they were surrounded by a community, which was a German community, because they had moved from Germany to Australia, and so they were actually quite well connected within that German community. But it was also, in a sense, insular, because all the connections that they made when they arrived were within that German community."_
 
 ### Feeling a lack of belonging 
-* _ "I don't think I was acutely aware of how different my family was until different events occurred."_
+* "I don't think I was acutely aware of how different my family was until different events occurred."_
 
 
 
