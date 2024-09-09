@@ -4,8 +4,7 @@ Motivation: motivated by a desire for better educational and quality-of-life opp
 
 Challenges: primary challenges included language barriers, financial constraints, and the distance from family back in Taiwan.
 
-Strategies: She proactively sought out language classes which allowed groups of people who are in similar situation to work together, community 
-involvement, and built connections with Taiwanese communities to feel more at home.
+Strategies: She proactively sought out language classes which allowed groups of people who are in similar situation to work together, community involvement, and built connections with Taiwanese communities to feel more at home.
 
 Support Networks: Built her support network through proactive engagement in community events and volunteering, which helped mitigate her loneliness.
 
