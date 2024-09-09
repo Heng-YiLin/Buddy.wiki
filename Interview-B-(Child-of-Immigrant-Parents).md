@@ -12,15 +12,19 @@
 * An application for immigrant parents could be installed in schools, given the insight that children can be a catalyst for fostering connections between parents.
 * Community guidelines and culturally informed design would be vital when designing for immigrant parents. Prioritising these elements, as well as user safety would aim to limit any hostility which unfortunately continues to be experienced by immigrants.
 
-## Key Quotes 
+## Quotes and Themes
 
-_* “So I think having us as children and then connecting to other parents through us, whether it was within a work context or then once we started school, I think that was a massive, way for them to connect and develop relationships.”_
+### Children have the power to connect parents 
 
-_* "They moved into a situation where they were surrounded by a community, which was a German community, because they had moved from Germany to Australia, and so they were actually quite well connected within that German community. But it was also, in a sense, insular, because all the connections that they made when they arrived were within that German community."_
+* _ “So I think having us as children and then connecting to other parents through us, whether it was within a work context or then once we started school, I think that was a massive, way for them to connect and develop relationships.”_
 
-_* "It's hard as a young child to be aware of what your parents are going through"_
+* _ "It's hard as a young child to be aware of what your parents are going through"_
 
-_* "I don't think I was acutely aware of how different my family was until different events occurred."_
+### Connection to home culture 
+* _ "They moved into a situation where they were surrounded by a community, which was a German community, because they had moved from Germany to Australia, and so they were actually quite well connected within that German community. But it was also, in a sense, insular, because all the connections that they made when they arrived were within that German community."_
+
+### Feeling a lack of belonging 
+* _ "I don't think I was acutely aware of how different my family was until different events occurred."_
 
 
 
