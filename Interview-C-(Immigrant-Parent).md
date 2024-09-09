@@ -6,7 +6,8 @@
 
 * **Prejudice -** another barrier faced by immigrant parents (and families). Can make it very difficult to feel welcome in your new country.
 
-## Considerations
+## Quotes and Themes
+
 
 ## Transcript
 
