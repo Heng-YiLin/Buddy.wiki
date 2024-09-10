@@ -23,4 +23,4 @@ Wong-Villacres, M., Kumar, N., & DiSalvo, B. (2019). The Work of Bilingual Paren
 * The paper also highlights the importance of cultural sensitivity. The proposed system needs to respect each immigrant parents’  cultural nuances and provide education on the local culture to assist them in building connections with the local community and prevent different culture groups from isolation. 
 * Furthermore, the paper shows that English language learners desire more contextual, habitual, and reflective support. This means the system should offer contextual learning opportunities, such as role-playing modules for real-life scenarios. These features would allow immigrant parents to integrate more effectively into local communities, as language barriers would be minimised.
 
-
+Adinawa Adjagbodjou, & Kaufman, G. (2024). Envisioning Support-Centered Technologies for Language Practice and Use: Needs and Design Opportunities for Immigrant English Language Learners (ELLs). https://doi.org/10.1145/3613904.3642236
