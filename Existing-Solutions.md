@@ -2,11 +2,15 @@
 The existing solutions you critiqued in your team's analysis of parenthood loneliness include:
 
 ReachOut - ReachOut is a mental health app designed to provide support and resources for individuals facing mental health challenges. It offers features like peer support, mood tracking, and access to mental health resources. Users can connect with others who have similar experiences, share their feelings, and find community support. The app aims to reduce stigma around mental health and provide a safe space for users to express themselves and seek help. It’s a valuable tool for those looking to enhance their mental well-being and connect with others. It relies on non-immediate interaction  through forums or asynchronous discussions, missing the opportunity for real-time, direct social connection.
+(https://reachout.chat/)
 
 Frolo - Frolo is a social networking app aimed at single parents, helping them connect and build a community. It provides a platform for single parents to share experiences, advice, and support. Users can create profiles, find local events, and join discussions tailored to single parenting. Frolo emphasizes friendship and community, offering a safe space for single parents to connect with others who understand their unique challenges and joys. It’s designed to reduce feelings of isolation and foster a supportive network. This creates accessibility challenges, especially for parents in rural or marginalized areas who may have limited opportunities to find local connections.
+(https://www.frolo.com/)
 
 Peanut -  social networking app designed specifically for women, particularly those who are navigating motherhood and fertility. It allows users to connect with others in similar stages of life, whether they’re trying to conceive, pregnant, or already mothers. The app features various ways to connect, such as chat groups, forums, and shared experiences, helping women find support, advice, and community. It emphasizes a safe space for discussion around topics like parenting, health, and relationships. It faces limitations in accessibility for diverse populations, particularly those from lower socioeconomic backgrounds or non-English-speaking communities. This creates a cultural barrier that excludes certain groups.
+(https://www.peanut-app.io/)
 
 Mush - It allows users to find other parents nearby with similar interests and children’s ages, facilitating friendships and support networks. The app features local meetups, group chats, and resources for parenting. It’s focused on creating a safe space for parents to share experiences, ask questions, and find companionship in their parenting journey. Mush is another app for parents that emphasizes digital interactions. However, like Peanut and Frolo, it risks fostering shallow, impersonal connections due to the nature of online interactions.
+(https://play.google.com/store/apps/details?id=com.cloudwapp.msocial&hl=en_AU)
 
 Each of these solutions addresses aspects of parenthood loneliness but falls short in areas such as real-time support, inclusivity, and depth of connection.
