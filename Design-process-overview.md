@@ -24,3 +24,17 @@ Wong-Villacres, M., Kumar, N., & DiSalvo, B. (2019). The Work of Bilingual Paren
 * Furthermore, the paper shows that English language learners desire more contextual, habitual, and reflective support. This means the system should offer contextual learning opportunities, such as role-playing modules for real-life scenarios. These features would allow immigrant parents to integrate more effectively into local communities, as language barriers would be minimised.
 
 Adinawa Adjagbodjou, & Kaufman, G. (2024). Envisioning Support-Centered Technologies for Language Practice and Use: Needs and Design Opportunities for Immigrant English Language Learners (ELLs). https://doi.org/10.1145/3613904.3642236
+
+* The paper indicates that real-time family interactions are essential, evidenced by the quote, “children in this study used Skype… to communicate with family and friends in the heritage country.” This suggests a need for systems that utilize familiar platforms parents have been using, as well as a need for real-time video communication methods.
+* The importance of shared experiences is also emphasized: “media technologies can enable families to be a part of each other’s lives through shared experiences.”
+* "The regular communication with grandparents... resulted in close bonds." This indicates that a sense of belonging can be formed through community or social network features where immigrant parents can share experiences. Two examples identified by the paper are:
+* Creating forums can help parents connect, aligning with the idea of fostering “strong intergenerational ties.”
+* An event calendar meets the need for local cultural connections, supported by the observation that “annual visits to Hungary were vital” for maintaining relationships.
+* The paper also identifies the effectiveness of organizing virtual cultural events (like cooking classes, storytelling sessions, or holiday celebrations) that allow parents to engage with their heritage. Participants noted that technology served as "a bridge to heritage culture," enhancing their understanding of customs and traditions and building deeper connections between participants.
+* Offer access to support groups or counselling services tailored for immigrant families. This addresses the need for adult involvement and professional guidance, as "parents were essential in selecting appropriate resources."
+
+Tunde Szecsi tszecsi@fgcu.edu & Janka Szilagyi (2012) Immigrant Hungarian families' perceptions of new media technologies in the transmission of heritage language and culture, Language, Culture and Curriculum, 25:3, 265-281, DOI: [10.1080/07908318.2012.722105](https://doi.org/10.1080/07908318.2012.722105)
+
+
+
+
