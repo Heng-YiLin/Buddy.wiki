@@ -1,5 +1,5 @@
 # Combination of all interviews conducted
-## Interview A (child of immigrant parents)
+# Interview A (child of immigrant parents)
 ## Summary
 This interview provided valuable insight into the challenges and experiences immigrant parents face, as seen through the lens of their child. The six themes formed from the interview offer a perspective on the impact of immigration on social integration and cultural adaptation on the parents and the child's experiences. 
 
@@ -395,7 +395,7 @@ Nisha Vashist: Do you have anything? Do you have anything else that you want to 
 00:13:43.670 --> 00:13:46.880
 Interview 1: No, I think I said everything that I want to.
 
-## Interview B (Child of Immigrant Parents)
+# Interview B (Child of Immigrant Parents)
 
 
 ## Interview Insights
@@ -487,7 +487,7 @@ And I still remember, like, one of I would I remember going and staying with one
 
 Because no matter where you're from or, um, what your circumstances are, if you have children who are going through, you know, either not sleeping through the night or who are teething or who, uh, just saying to walk, or if you're at that similar level and you know, even if you don't have any culture context, it's all pretty much the same and you're able to connect irrespective of your background. So I think having us as children and then connecting to other parents through them, whether it was within their work context or then once we started school, I think that was a massive, um, way for them to connect and develop relationships.
 
-## Interview C (Immigrant Parent)
+# Interview C (Immigrant Parent)
 
 ## Interview Insights
 
@@ -565,14 +565,14 @@ Just a shock to the system.
 
 The other neighbours were all Australian. they were very distant in the beginning. But then when we try to be very friendly and very sort of greeting and say hello, so that they felt We are normal people, yeah, yeah. They warm to us, to us. We're really very friendly, and so we didn't feel threatened apart from this old couple.
 
-## Interview D (immigrant parent)
+# Interview D (immigrant parent)
 
 ## Summary
 This interview provided valuable insight into their experiences of immigrating to Australia, particularly on the difficulty finding work in their profession, language barriers, and financial struggles. The interviewee explained their move to Australia was driven by a desire for a better lifestyle and opportunities for their family. The move was challenging for a young child with limited financial resources. Loneliness and isolation set in after six months, exacerbated by the lack of household help they had back home. While work kept them busy, mental stress and feelings of isolation persisted. The interviewee relied on social media to stay connected with family and friends back home to combat loneliness. They also gradually built a local network through work and connections with people from similar cultural backgrounds. Despite their qualifications, the interviewee explained their frustrations with the credentialing process and English language exams, highlighting a mismatch in expectations and a lack of support from the government. Parenthood became more challenging in Australia due to the increased reliance on daycare, a significant shift from their previous experience.
 
 ## Themes and quotes
 
-## Transcript 
+### Transcript 
 1
 00:00:00.750 --> 00:00:02.230
 Nisha Vashist: Alright recording. Okay.
@@ -797,9 +797,9 @@ Nisha Vashist: Yeah, because quite often I have to go to the job. And she has to
 00:08:59.220 --> 00:09:06.589
 Nisha Vashist: thats that's all the questions. Thank you very much for doing the interview. 
 
-## Interview E
+# Interview E
 
-# Theme and summary:
+## Theme and summary:
 
 ***
 
@@ -827,7 +827,7 @@ Support Networks: Built her support network through proactive engagement in comm
 * "Finding a Taiwanese community was a huge comfort. It made me feel like I had a piece of home here. "
 
 
-# Transcript:
+## Transcript:
 ***
 **Interviewer: thank you for joining us today. To start off, could you tell me a little about your experience moving to a new country? What motivated you to move?**
 
@@ -881,9 +881,9 @@ Interviewer: Thank you so much for sharing your experiences,  . It’s been insi
 Thank you for having me. It’s been a pleasure to share my story.
  
 
-## Interview F
+# Interview F
 
-# Themes and insight
+## Themes and insight
 Motivation: motivation stemmed from a previous positive experience studying in Australia and a desire for a better lifestyle.
 
 Challenges: faced loneliness due to distance with family as they couldn't adapt and find financial footing in Australia, frequent travel back to Asia, and balancing work with the need to build a social network.
@@ -892,7 +892,7 @@ Adaptation Strategies: He addressed loneliness by staying connected with family 
 
 Support Networks: social network grew through work relationships, Asian community events, and his wife’s efforts, which helped the family adjust to their new environment.
 
-# Transcript
+## Transcript
 **Interviewer: Hi  , thank you for joining us today. To start off, could you tell me a little about your experience moving to a new country? What motivated you to move?**
 
 Hi, and thanks for having me. I always wanted to move to Australia as i studied here when i was younger, after experiencing the lifestyle here i found it to be much better than Asia.
