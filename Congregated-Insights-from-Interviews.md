@@ -2,27 +2,27 @@
 ## Cultural Barriers:
 
 All interviewees highlighted difficulties in adapting to a new culture, including struggles with language and cultural differences. This limited their ability to integrate into local communities.
-Nisha and Lonni noted racism and cultural hostility as factors that made integration difficult.
+Interviewees noted racism and cultural hostility as factors that made integration difficult.
 
 ## Language Barriers:
 
 Language was a significant challenge for all three interviewees, which limited their social connections and created feelings of isolation.
-Henry felt powerless due to his poor English skills, and Nisha and Lonni also mentioned language issues in connecting with others.
+An interviewee mentioned feeling powerless due to their poor English skills, others also mentioned language issues in connecting with others.
 
 ## Social Isolation:
 
-Nisha and Lonni relied on their familiar cultural groups to foster social connections, while Henry struggled with loneliness due to his inability to integrate.
-Lonni’s children acted as a bridge for social connections with other Australian families, a rare instance of cross-cultural interaction.
+Some interviewees relied on their familiar cultural groups to foster social connections, while others mentioned that they struggled with loneliness due to their inability to integrate.
+One positive note from the interviews was that for some people, children acted as a bridge for social connections with other Australian families.
 
 ## Employment and Financial Barriers:
 
 Financial struggles were a key theme, particularly due to the devaluation of foreign degrees and difficulties finding work that matched their skills.
-Henry had to travel back to Asia to find work, which created family disconnect, while Lonni and Nisha also faced employment difficulties in their new country.
+One had to travel back to Asia to find work, which created family disconnect, whilst others also faced employment difficulties in their new country. Particularly, the education they received in another country was invalidated upon moving.
 
 ## Support Networks:
 
-Technology (e.g., Facebook for Nisha) was used as a tool to maintain connections with their home countries, but local support systems were often lacking or inaccessible.
-Lonni and Henry both benefited from classes or congregations that helped them feel more grounded, but overall, support networks were insufficient.
+Technology was used as a tool to maintain connections with their home countries, but local support systems were often lacking or inaccessible.
+Some interviewees talked about benefitting from classes or congregations that helped them feel more grounded, but overall, support networks were insufficient.
 
 # Key Insights for Design:
 ## Cultural and Language Integration Support:
@@ -42,4 +42,4 @@ While immigrants use technology to maintain connections back home, there’s a n
 
 ## Parental Support:
 
-Offering solutions that cater to the needs of immigrant parents, such as affordable childcare or peer support groups, would help address concerns around social isolation and reliance on familiar cultural circles.
+Offering solutions that cater to the needs of immigrant parents, such as peer support groups, would help address concerns around social isolation and reliance on familiar cultural circles.
