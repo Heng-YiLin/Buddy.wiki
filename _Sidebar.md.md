@@ -9,8 +9,8 @@
 - [Interview Insights](https://github.com/Heng-YiLin/DECO3500/wiki/Congregated-Insights-from-Interviews)
 - [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Interviews)
 - [Interview Protocols](Interview-Protocols)
- - [Immigrant Parent Protocol] (https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-child-of-immigrant-parents.)
- - [Immigrant Child Protocol] (https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-immigrant-parents.)
+  - [Immigrant Parent Protocol] (https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-child-of-immigrant-parents.)
+  - [Immigrant Child Protocol] (https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-immigrant-parents.)
 
 ## Requirements
 - [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
