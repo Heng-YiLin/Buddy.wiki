@@ -1,38 +1,38 @@
 # BuddyUp
 
-## Main Pages
-- [Overview](Overview)
+## 1. Main Pages
+### 1.1. [Overview](Overview)
 
-## Research
-- [Literature Reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
-- [Existing Solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)
-- [Interview Insights](https://github.com/Heng-YiLin/DECO3500/wiki/Congregated-Insights-from-Interviews)
-- [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Interviews)
-- [Interview Protocols](Interview-Protocols)
-  - [Immigrant Parent Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-child-of-immigrant-parents)
-  - [Immigrant Child Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-immigrant-parents)
+## 2. Research
+### 2.1. [Literature Reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
+### 2.2. [Existing Solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)
+### 2.3. [Interview Insights](https://github.com/Heng-YiLin/DECO3500/wiki/Congregated-Insights-from-Interviews)
+### 2.4. [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Interviews)
+### 2.5. [Interview Protocols](Interview-Protocols)
+#### 2.5.1. [Immigrant Parent Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-child-of-immigrant-parents)
+#### 2.5.2. [Immigrant Child Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Interview-protocol-for-immigrant-parents)
 
-## Requirements
-- [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
-- [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
-- [Initial Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
-- [Technology Research](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-research)
-- [Refined Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
+## 3. Requirements
+### 3.1. [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
+### 3.2. [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
+### 3.3. [Initial Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
+### 3.4. [Technology Research](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-research)
+### 3.5. [Refined Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
 
-## Designs
-- [Interaction Workflow Diagram](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
-- [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
+## 4. Designs
+### 4.1. [Interaction Workflow Diagram](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
+### 4.2. [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
 
-## Design Process Overview
-- [Design Process](Design-Process)
+## 5. Design Process Overview
+### 5.1. [Design Process](Design-Process)
 
-## Stand-Ups
-- [Daily Stand-Ups](Daily-Stand-Ups)
+## 6. Stand-Ups
+### 6.1. [Daily Stand-Ups](Daily-Stand-Ups)
 
-## Interactive Prototype
-- [Installation](Installation) 
-- [Contributing](Contributing)
-- [Changelog](Changelog)
+## 7. Interactive Prototype
+### 7.1. [Installation](Installation) 
+### 7.2. [Contributing](Contributing)
+### 7.3. [Changelog](Changelog)
 
-## Road Map
-- [Road Map](Road-Map)
+## 8. Road Map
+### 8.1 [Road Map](Road-Map)
