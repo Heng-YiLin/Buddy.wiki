@@ -1,4 +1,5 @@
 # Combination of all interviews conducted
+Interviews summaries, themes and transcript are all noted below.
 
 ## Table of Contents
 - [Interview A (Child of Immigrant Parents)](#interview-a-child-of-immigrant-parents)
