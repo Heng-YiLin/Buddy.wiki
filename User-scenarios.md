@@ -1,6 +1,7 @@
-User scenario 
-Immigrant parent
-User scenarios: exploring interaction of the proposed system
+# User scenario
+
+# User scenarios:
+#xploring interaction of the proposed system
 The illustrated scenarios below highlight the key potential users who might engage with the proposed system. They detail users’ goals, tasks, and the context in which they operate. These scenarios will guide our team towards a more user-centred design process, ultimately resulting in a more effective system that can alleviate feelings of loneliness in immigrant parents.
 # Scenario 1
 User Profile: Chen
