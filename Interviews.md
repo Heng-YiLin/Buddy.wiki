@@ -1,4 +1,31 @@
 # Combination of all interviews conducted
+
+## Table of Contents
+- [Interview A (Child of Immigrant Parents)](#interview-a-child-of-immigrant-parents)
+  - [Summary](#summary)
+  - [Themes and Quotes Identified](#themes-and-quotes-identified)
+  - [Transcript](#transcript)
+- [Interview B](#interview-b)
+  - [Summary](#summary-1)
+  - [Themes and Quotes Identified](#themes-and-quotes-identified-1)
+  - [Transcript](#transcript-1)
+- [Interview C](#interview-c)
+  - [Summary](#summary-2)
+  - [Themes and Quotes Identified](#themes-and-quotes-identified-2)
+  - [Transcript](#transcript-2)
+- [Interview D](#interview-d)
+  - [Summary](#summary-3)
+  - [Themes and Quotes Identified](#themes-and-quotes-identified-3)
+  - [Transcript](#transcript-3)
+- [Interview E](#interview-e)
+  - [Summary](#summary-4)
+  - [Themes and Quotes Identified](#themes-and-quotes-identified-4)
+  - [Transcript](#transcript-4)
+- [Interview F](#interview-f)
+  - [Summary](#summary-5)
+  - [Themes and Quotes Identified](#themes-and-quotes-identified-5)
+  - [Transcript](#transcript-5)
+
 # Interview A (child of immigrant parents)
 ## Summary
 This interview provided valuable insight into the challenges and experiences immigrant parents face, as seen through the lens of their child. The six themes formed from the interview offer a perspective on the impact of immigration on social integration and cultural adaptation on the parents and the child's experiences. 
