@@ -1,16 +1,16 @@
 # Social 
 
 (Possible Social Concepts)
-Awareness
-Collaboration
-Coordination
-Articulation work
-Conversation
-Interaction
-Mutual learning
-Presence
-Activity traces
-Synchronous/Asynchronous
+* Awareness
+* Collaboration
+* Coordination
+* Articulation work
+* Conversation
+* Interaction
+* Mutual learning
+* Presence
+* Activity traces
+* Synchronous/Asynchronous
 
 **Collaboration(?) and interaction:** The buddy-up feature of the platform facilitates social collaboration between users. It connects primary users (immigrant parents) to other primary users, as well as facilitating collaboration and interaction between secondary users (local parents).
 
@@ -18,14 +18,14 @@ Synchronous/Asynchronous
 
 # Mobile
 (Potential Mobile Concepts)
-Context-specific
-Context-diverse
-Context-independent
-Context-aware
-Location-specific
-Location-aware
-Transience
-Public/private
+* Context-specific
+* Context-diverse
+* Context-independent
+* Context-aware
+* Location-specific
+* Location-aware
+* Transience
+* Public/private
 
 **Location-specific:** The physical screens that integrate with the mobile application are situated in schools. The content that the screens display is specific to their location in terms of the fact that no two schools will display the same content to users. For example, different screens will display different events, and word clouds based on differing user input in each school user group. More specifically the physical screen will be located in areas that are accessible to parents, such as pick-up zones. 
 
