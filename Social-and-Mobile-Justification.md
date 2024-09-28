@@ -14,7 +14,7 @@
 
 **Collaboration(?) and interaction:** The buddy-up feature of the platform facilitates social collaboration between users. It connects primary users (immigrant parents) to other primary users, as well as facilitating collaboration and interaction between secondary users (local parents).
 
-**Awareness:** The word cloud feature collates topics and words that have been mentioned with the highest frequency each week. The word cloud is presented on the physical screen for parents to view whilst at the school. This feature facilitates awareness amongst users, as it provides insight into the key sentiments felt by parents each week, with an aim to facilitate awareness within the community.
+**Awareness:** The word cloud data visualisation, feature collates topics and words that have been mentioned with the highest frequency each week. The word cloud is presented on the physical screen for parents to view whilst at the school. This feature facilitates awareness amongst users, as it provides insight into the key sentiments felt by parents each week, with an aim to facilitate awareness within the community.
 
 # Mobile
 (Potential Mobile Concepts)
