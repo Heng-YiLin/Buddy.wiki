@@ -25,7 +25,7 @@ Local primary school
 
 ### Insights and Design Implications
 * The Buddy physical screen may alleviate boredom and frustration felt by waiting parents and provide a short-term benefit of 'entertainment' in addition to the long-term benefit of fostering connection and alleviating loneliness
-* Since several parents were standing alone, the buddy screen could be a communal point in the pick-up zone and act as a conversation starter. 
+* Since several parents were standing alone, the Buddy screen may serve as a communal point in the pick-up zone and act as a conversation starter. 
 
 ### Field observation additional note: 
 observation was conducted whilst picking up younger siblings from school. 
