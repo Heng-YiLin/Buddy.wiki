@@ -1,6 +1,6 @@
-*Parent engagement has been shown to improve students’ self-esteem, school attendance, and behaviour at school.(Department of Education, 2024)
+_Parent engagement has been shown to improve students’ self-esteem, school attendance, and behaviour at school.(Department of Education, 2024)_
 
-
+Buddy aims to relieve loneliness in immigrant parents through fostering connection and increasing parent engagement levels in school settings. 
 The proposed location for the physical screen element of the platform is school drop-off/pick-up zones. There are a range of advantages and benefits associated with positioning the platform in this space, as well as introducing a stationary second touch point for the Buddy platform. 
 
 Models such as the Dual Navigation Approach (DNA) indicate that a bi-faceted approach to fostering parent engagement is vital. The two facets are the school-based component and home-based aspects. This model has been applied to our technological concept, where the mobile element of the concept forms the home-based aspect, and the physical screen situated at school pick-ups is the school-based component. 
