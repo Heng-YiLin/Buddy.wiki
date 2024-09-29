@@ -1,12 +1,12 @@
 ### Template
-## Field Observation Objective
+### Field Observation Objective
 
-## Location Details
+### Location Details
 
-## User Actions and Touchpoints
+### User Actions and Touchpoints
 
-## Opportunities for Physical Platform Integration
+### Opportunities for Physical Platform Integration
 
-## Potential Challenges
+### Potential Challenges
 
-## Insights and Design Implications
+### Insights and Design Implications
