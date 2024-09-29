@@ -1,4 +1,4 @@
-_Parent engagement has been shown to improve students’ self-esteem, school attendance, and behaviour at school.(Department of Education, 2024)_
+**_Parent engagement has been shown to improve students’ self-esteem, school attendance, and behaviour at school.(Department of Education, 2024)_**
 
 Buddy aims to relieve loneliness in immigrant parents through fostering connection and increasing parent engagement levels in school settings. 
 The proposed location for the physical screen element of the platform is school drop-off/pick-up zones. There are a range of advantages and benefits associated with positioning the platform in this space, as well as introducing a stationary second touch point for the Buddy platform. 
