@@ -13,4 +13,7 @@ Peanut -  social networking app designed specifically for women, particularly th
 Mush - It allows users to find other parents nearby with similar interests and children’s ages, facilitating friendships and support networks. The app features local meetups, group chats, and resources for parenting. It’s focused on creating a safe space for parents to share experiences, ask questions, and find companionship in their parenting journey. Mush is another app for parents that emphasizes digital interactions. However, like Peanut and Frolo, it risks fostering shallow, impersonal connections due to the nature of online interactions.
 (https://play.google.com/store/apps/details?id=com.cloudwapp.msocial&hl=en_AU)
 
+ParentCircle - ParentCircle is a  low-cost solution to encourage physical interaction between parents in social spaces, and thus, help them build an effective support network. Parents can share announcements, chat, and are encouraged to form lasting, real world relationships. This reveals an implication that there is an opportunity to design a solution targeted towards single parents, helping alleviate their feelings of loneliness and lack of social support. Another implication was how the design needs to help create a new network of friends as it can fill the social and personal holes within a single parent.
+(https://dl.acm.org/doi/abs/10.1145/3027063.3049271)
+
 Each of these solutions addresses aspects of parenthood loneliness but falls short in areas such as real-time support, inclusivity, and depth of connection.
