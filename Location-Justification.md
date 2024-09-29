@@ -3,7 +3,7 @@
 Buddy aims to relieve loneliness in immigrant parents through fostering connection and increasing parent engagement levels in school settings. 
 The proposed location for the physical screen element of the platform is school drop-off/pick-up zones. There are a range of advantages and benefits associated with positioning the platform in this space, as well as introducing a stationary second touch point for the Buddy platform. 
 
-Models such as the Dual Navigation Approach (DNA) indicate that a bi-faceted approach to fostering parent engagement is vital. The two facets are the school-based component and home-based aspects. This model has been applied to our technological concept, where the mobile element of the concept forms the home-based aspect, and the physical screen situated at school pick-ups is the school-based component. 
+Models such as the Dual Navigation Approach (DNA) indicate that a bi-faceted approach to fostering parent engagement is vital. The two facets are the school-based component and home-based aspects (Jaynes, 2017). This model has been applied to our technological concept, where the mobile element of the concept forms the home-based aspect, and the physical screen situated at school pick-ups is the school-based component. 
 
 ### High-traffic touch point
 School pick-ups are the first, and often primary touchpoint of the school for parents. They are high-traffic areas for the primary and secondary user groups of Buddy, leading to the logical placement of the physical screens in school pick-up zones. The pick-up zone is a place where parents wait for their children and during this waiting period, the Buddy platform presents itself as a platform that parents can access whilst they pass the time. 
