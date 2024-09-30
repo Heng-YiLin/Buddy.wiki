@@ -28,7 +28,7 @@ Local primary school, 2:45pm - 3:20pm
 * Since several parents were standing alone, the Buddy screen may serve as a communal point in the pick-up zone and act as a conversation starter. 
 
 ### Field observation additional note: 
-observation was conducted whilst picking up younger siblings from school. 
+Observation was conducted whilst picking up younger siblings from school. 
 
 ## Field Observation 2
 ### Field Observation Objective
@@ -46,3 +46,5 @@ Local high school, 2:50pm - 3:15pm
 ### Insights and Design Implications
 * The high school drop-off area receives much less foot traffic meaning a physical screen in this area may not be as effective as in a primary school setting. 
 * Alternate options may need to be considered for high school to ensure feasibility in these settings. 
+### Field observation additional note: 
+Observation was conducted whilst picking up younger siblings from school. 
