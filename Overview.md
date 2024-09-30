@@ -1,0 +1,1 @@
+[Figma Design](https://www.figma.com/design/LjDEqUzuitm3JDmmtUc1q2/DECO-3500?node-id=0-1&node-type=canvas&t=v82ye4ZIz3jxHCU3-0)
