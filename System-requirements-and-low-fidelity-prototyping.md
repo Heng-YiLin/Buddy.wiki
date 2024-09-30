@@ -1,4 +1,4 @@
-# Mobile Application Screens*
+# Mobile Application Screens
 
 1. ## Splash Screen
     - *Components*:
@@ -34,9 +34,7 @@
         - Bottom navigation bar with icons for Home, Buddy-Up, Calendar, Forum, Profile 
         - Dashboard-like layout; main features are prominently displayed with quick links (upcoming events and buddy updates) 
         - If the user does not have location services, have a banner prompting to include it. 
-
 ![image](https://github.com/user-attachments/assets/264939e6-e978-45b8-9cbc-50dec4ed5fe0)
-
 7. ## Buddy-Up System Screens
     - *Buddy Match Overview Screen*
         - *Components*:
@@ -46,12 +44,15 @@
             - Users can scroll through potential buddies by looking at the categories of the same cultural background and the same interest
             - If the user has location services on, then a category of nearby buddy will be included. The user will be prompted to turn it on if they do not have it on to expand their reach. 
             - If the user has visibility services, each category will have profiles from other schools. If they do not have it on, the user will be prompted to turn it on to expand their reach. 
+![image](https://github.com/user-attachments/assets/5481c4c4-b36b-4a0c-b150-b42acacd07fc)
+![image](https://github.com/user-attachments/assets/24b1b18b-8156-4103-9af5-3b49e4161d1d)
+![image](https://github.com/user-attachments/assets/87c19e60-ce22-4961-b216-80e27ee73401)
     - *Buddy Profile Screen*
         - *Components*:
             - Detailed profile with photo, cultural background, interests, and languages.
             - "Request" button (If the user has no 'buddy-up' with the user yet.
             - "Remove buddy" and "Send Message" button (If the user is currently a buddy with that user)
-
+![image](https://github.com/user-attachments/assets/eb49974e-c94c-4e63-9233-e1bdf56f608b)
     - *Messaging Screen*
         - *Components*:
             - Chat interface with message bubbles. A translation button at the end of each message bubble (translate to the primary language the user has selected) 
@@ -72,8 +73,8 @@
          - *Components*:
              - Event title, date, time, location.
              - Description and agenda.
-             - "Join Event" button. (If the user has joined the event, the button should be "Can't attend")
              - "View Group Chat" button.
+             - "Join Event" button. (If the user has joined the event, the button should be "Can't attend")
 ![image](https://github.com/user-attachments/assets/ef43abbf-7a8a-40e1-a910-9ee2f84847f4)
     - *Add event*
         - *Components*:
@@ -93,6 +94,7 @@
             - List of topic categories with icons (e.g., Popular, Upcoming Event, Education, Healthcare, Culture).
             - Preview of posts with the date and category they relate to. 
             - "Add post" button. 
+![image](https://github.com/user-attachments/assets/b1d39644-47ce-4017-bf32-102daaa83931)
     - *Post*
         - *Components*:
             - Number of post title
@@ -102,6 +104,7 @@
             - Text input field to reply.
             - Allow user to be anonymous when responding
             - Allow user to browse the existing discussion
+![image](https://github.com/user-attachments/assets/832e449f-606b-4e53-8871-70d41611fe42)
 10. ## Profile Screen
     - *Components*:
         - User's profile picture, name, brief bio.
