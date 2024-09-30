@@ -116,3 +116,5 @@
         - Privacy options.
         - Help and support.
         - Logout button.
+
+# Physical Screens
