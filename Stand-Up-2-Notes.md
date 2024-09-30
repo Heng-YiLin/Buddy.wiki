@@ -20,3 +20,11 @@
 * be strategic about what you are evaluating 
 * how does the system enable you to connect with parents through kids? How does the classroom end facilitate the experience? 
 * 'How might we?'
+
+
+### Next Steps
+* Dummy data for 3 different events, e.g. orchestra performance, book week, start of term 4. 
+* Test physical screen - write something in the application and it appears at different times to evaluate that aspect. (they imagine they're at the school since we can't actually test in a school)
+* Does the buddy-up actually foster connection? (second priority)   
+* Evaluation plan --> dev
+* Classroom and parents and location then social connection (how they find a buddy) 
