@@ -20,7 +20,7 @@
         - "Sign Up" and "Login" buttons.
         - Option to log in with social accounts (e.g., Google, Facebook).
         - Clean layout with fields centered; links for "Forgot Password" and "Create an Account."
-5. *User Registration Screen*
+5. ## User Registration Screen
     - *Components*:
         - Fields for name, email, password, confirm password (all mandatory fields)
         - Dropdowns for languages spoken, cultural background, and interests (all mandatory fields)
