@@ -13,7 +13,7 @@
 ### Field Observation Objective
 The objective of this observation is to gain a deeper insight into the primary and secondary stakeholders of the platform and how they interact in a school setting, specifically at drop-off and pick-up times.
 ### Location Details
-Local primary school, 2:45pm - 3:20pm 
+Local primary school, 3pm - 3:20pm 
 ### User Actions and Touchpoints
 * Parents are waiting in cars or in the pickup area. 
 * Some parents are chatting to one another and others stand alone
