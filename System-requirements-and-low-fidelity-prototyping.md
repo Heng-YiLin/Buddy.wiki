@@ -34,6 +34,9 @@
         - Bottom navigation bar with icons for Home, Buddy-Up, Calendar, Forum, Profile 
         - Dashboard-like layout; main features are prominently displayed with quick links (upcoming events and buddy updates) 
         - If the user does not have location services, have a banner prompting to include it. 
+
+![image](https://github.com/user-attachments/assets/264939e6-e978-45b8-9cbc-50dec4ed5fe0)
+
 7. ## Buddy-Up System Screens
     - *Buddy Match Overview Screen*
         - *Components*:
@@ -64,21 +67,26 @@
             - Tap to see the event on that day.  
             - "Add Event" button.
             - Users can see upcoming events at a glance; dates with events are clickable.
-    - *Event Details Screen*
-        - *Components*:
-            - Event title, date, time, location.
-            - Description and agenda.
-            - "Join Event" button.
-            - "Join Group Chat" button.
+![image](https://github.com/user-attachments/assets/548bf37e-e281-4a13-8c76-eaa20d60731f)
+     - *Event Details Screen*
+         - *Components*:
+             - Event title, date, time, location.
+             - Description and agenda.
+             - "Join Event" button. (If the user has joined the event, the button should be "Can't attend")
+             - "View Group Chat" button.
+![image](https://github.com/user-attachments/assets/ef43abbf-7a8a-40e1-a910-9ee2f84847f4)
     - *Add event*
         - *Components*:
             - Input fields for Photo, Event name, Start date, Start time, End date, End time, Who can see it? (options: School name, buddy name, everyone), description, agenda, filter selection (All the filter choices in the Calendar Overview Screen screen. 
             - "Create Event" button.
+![image](https://github.com/user-attachments/assets/386762f8-b368-462f-8ec3-f9c227b4eb83)
     - *Group Chat Screen for Events*
         - *Components*:
             - The chat interface is similar to the messaging screen mentioned above.
             - Amount of participants
             - Enables communication among event attendees.
+![image](https://github.com/user-attachments/assets/659e5699-403f-4644-8935-9a46971ffe9f)
+
 9. ## Forum System Screens
     - *Forum Categories Screen*
         - *Components*:
