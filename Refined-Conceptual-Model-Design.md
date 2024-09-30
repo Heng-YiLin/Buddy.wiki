@@ -122,3 +122,6 @@ The proposed system directly addresses the issue of loneliness among immigrant p
 * **Security and Privacy:** User data should be protected through encryption and compliance with data protection regulations.
 * **Scalability:** The system should handle an increasing number of users without performance degradation.
 * **Reliability:** The system should be available and provide accurate information with accurate updates.
+
+# [System requirements and low fidelity-prototyping](https://github.com/Heng-YiLin/DECO3500/wiki/System-requirements-and-low-fidelity-prototyping)
+Based on the Functional and Non-Functional Requirements derived from the conceptual model, the team was able to translate these into detailed system requirements. This transformation ensured that the technical specifications aligned with the overall project goals. As a result, the system requirements provided a structured framework that informed and guided the creation of the low-fidelity prototype. This allowed the team to approach the design process with a clearer understanding of the system's needs, ensuring that early design iterations were more focused and aligned with the desired outcomes.
