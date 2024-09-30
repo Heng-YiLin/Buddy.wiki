@@ -1,0 +1,22 @@
+* Make sure sections are integrated 
+### Further Testing 
+* Ideally you have access to parents and teachers, not going to be able to put it into a classroom but you will be able to run hypotheticals. 
+* Book week is a good scenario 
+* Have a few different events, e.g. sports carnivals, term 4 starting, book week etc. they serve as context so that people have a recent experience to relate to. 
+* Building a prototype you can show people around concrete scenarios is important (e.g. hard code different scenarios) 
+* Look at what's important to teachers vs students 
+* Create a window of connection between classroom and home, work out what the 
+* What other purposes would it be used for (e.g. fundraisers) that have nothing to do with the problem we are solving? Be aware of different agendas or use cases so we can design to facilitate (or not facilitate) them. (think about election spaces etc.) 
+* Look for deeper understanding, not just validation 
+* Learn about context and issues
+* Build things that have the greatest connection to social and mobile and the aspects that address the issue. 
+* prototype location-specific and interpersonal connections 
+* If they are people you know well enough that's good, if not you are stuck with a hypothetical - more difficult to evaluate, and more about whether the context addresses the issue (how does it change the landscape for a user?)
+* Connection between classroom and home is one aspect and the buddy system is something different. The novel aspect is the connection between the classroom and home (since WhatsApp and Facebook exist).
+* make sure the novelty is something users can appreciate 
+* evaluate the pairing part and the relationship between that and the classroom - how does that change parents' relationships with each other and the school? 
+* chat functionality does not need to be evaluated
+* balance of functionality and simulation (e.g. buddy system can be on Figma) 
+* be strategic about what you are evaluating 
+* how does the system enable you to connect with parents through kids? How does the classroom end facilitate the experience? 
+* 'How might we?'
