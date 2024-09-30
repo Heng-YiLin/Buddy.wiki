@@ -36,7 +36,7 @@
         - If the user does not have location services, have a banner prompting to include it. 
 ![image](https://github.com/user-attachments/assets/264939e6-e978-45b8-9cbc-50dec4ed5fe0)
 7. ## Buddy-Up System Screens
-    - *Buddy Match Overview Screen*
+    - ### Buddy Match Overview Screen
         - *Components*:
             - List of suggested buddies with profile pictures and names.
             - List of current requests to 'buddy-up'.
@@ -47,19 +47,19 @@
 ![image](https://github.com/user-attachments/assets/5481c4c4-b36b-4a0c-b150-b42acacd07fc)
 ![image](https://github.com/user-attachments/assets/24b1b18b-8156-4103-9af5-3b49e4161d1d)
 ![image](https://github.com/user-attachments/assets/87c19e60-ce22-4961-b216-80e27ee73401)
-    - *Buddy Profile Screen*
+    - ### Buddy Profile Screen
         - *Components*:
             - Detailed profile with photo, cultural background, interests, and languages.
             - "Request" button (If the user has no 'buddy-up' with the user yet.
             - "Remove buddy" and "Send Message" button (If the user is currently a buddy with that user)
 ![image](https://github.com/user-attachments/assets/eb49974e-c94c-4e63-9233-e1bdf56f608b)
-    - *Messaging Screen*
+    - ### Messaging Screen
         - *Components*:
             - Chat interface with message bubbles. A translation button at the end of each message bubble (translate to the primary language the user has selected) 
             - Text input field.
             - Icons for attachments and translation of their message (translated to the user's primary language).
 8. ## Calendar System Screens
-    - *Calendar Overview Screen*
+    - ### Calendar Overview Screen
         - *Components*:
             - Search events.
             - Filter events such as support groups, child-linked events, social groups, or educational sessions.
@@ -69,19 +69,19 @@
             - "Add Event" button.
             - Users can see upcoming events at a glance; dates with events are clickable.
 ![image](https://github.com/user-attachments/assets/548bf37e-e281-4a13-8c76-eaa20d60731f)
-     - *Event Details Screen*
+     - ### Event Details Screen
          - *Components*:
              - Event title, date, time, location.
              - Description and agenda.
              - "View Group Chat" button.
              - "Join Event" button. (If the user has joined the event, the button should be "Can't attend")
 ![image](https://github.com/user-attachments/assets/ef43abbf-7a8a-40e1-a910-9ee2f84847f4)
-    - *Add event*
+    - ### Add event
         - *Components*:
             - Input fields for Photo, Event name, Start date, Start time, End date, End time, Who can see it? (options: School name, buddy name, everyone), description, agenda, filter selection (All the filter choices in the Calendar Overview Screen screen. 
             - "Create Event" button.
 ![image](https://github.com/user-attachments/assets/386762f8-b368-462f-8ec3-f9c227b4eb83)
-    - *Group Chat Screen for Events*
+    - ### Group Chat Screen for Events
         - *Components*:
             - The chat interface is similar to the messaging screen mentioned above.
             - Amount of participants
@@ -89,13 +89,13 @@
 ![image](https://github.com/user-attachments/assets/659e5699-403f-4644-8935-9a46971ffe9f)
 
 9. ## Forum System Screens
-    - *Forum Categories Screen*
+    - ### Forum Categories Screen
         - *Components*:
             - List of topic categories with icons (e.g., Popular, Upcoming Event, Education, Healthcare, Culture).
             - Preview of posts with the date and category they relate to. 
             - "Add post" button. 
 ![image](https://github.com/user-attachments/assets/b1d39644-47ce-4017-bf32-102daaa83931)
-    - *Post*
+    - ### Post
         - *Components*:
             - Number of post title
             - Original post at the top.
