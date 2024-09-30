@@ -82,34 +82,23 @@
 9. ## Forum System Screens
     - *Forum Categories Screen*
         - *Components*:
-            - List of topic categories with icons (e.g., Education, Healthcare, Culture).
-            - Search bar.
-    - *Topic Thread Screen*
+            - List of topic categories with icons (e.g., Popular, Upcoming Event, Education, Healthcare, Culture).
+            - Preview of posts with the date and category they relate to. 
+            - "Add post" button. 
+    - *Post*
         - *Components*:
-            - List of threads under a category.
-            - Thread title, snippet, number of replies.
-            - "Start New Thread" button.
-            - Users can browse existing discussions or start new ones. This could instead be like articles and forum posts similar to that of health apps etc.
-    - *Discussion Screen*
-        - *Components*:
+            - Number of post title
             - Original post at the top.
-            - Replies in chronological order.
+            - Report a post
+            - Relate to a post (by liking it) 
             - Text input field to reply.
-            - Like, share buttons.
-10. ## Interactive Map Screen
-    - *Components*:
-        - World map with pins or highlighted regions representing users' origins.
-        - Zoom and pan functionality.
-        - Legend explaining colours/pins.
-        - Option to filter by specific criteria.
-        - Users can explore community diversity; clicking on regions shows related user profiles.
-        - List view or Map view (could be a connection to buddy up page)
-11. ## Profile Screen
+            - Allow user to be anonymous when responding
+            - Allow user to browse the existing discussion
+10. ## Profile Screen
     - *Components*:
         - User's profile picture, name, brief bio.
         - Editable sections for personal information, interests, settings.
-        - "My Buddies," "My Events," "My Posts" sections.
-12. ## Settings Screen
+11. ## Settings Screen
     - *Components*:
         - Language preferences.
         - Notification settings.
