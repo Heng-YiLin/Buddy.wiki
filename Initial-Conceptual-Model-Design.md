@@ -27,5 +27,5 @@ The mobile system also supports the core functionality of the buddy-up feature. 
 > Users should have personal profiles where they can manage their preferences, such as language settings, event interests, and buddy-up pairings, allowing for a more personalised experience.
 
 # System Paradigm
-Information here is informed by discussion from this [link](https://github.com/Heng-YiLin/DECO3500/wiki/Design-process-overview).
+Information here is informed by discussion from this [link](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-research).
 
