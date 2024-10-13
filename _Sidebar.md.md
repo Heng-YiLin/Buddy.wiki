@@ -14,7 +14,7 @@
 ## 3. Requirements
 ### 3.1 [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
 ### 3.2 [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
-### 3.3 [Initial Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
+### 3.3 [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
 ### 3.4 [Technology Research](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-research)
 ### 3.5 [Refined Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
 
