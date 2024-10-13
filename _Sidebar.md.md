@@ -35,7 +35,7 @@
 
 ## 7. Interactive Prototype
 ### 7.1 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
-### 7.2 [Contributing](https://github.com/Heng-YiLin/DECO3500/wiki/Contributing)
+### 7.2 [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Contribution)
 ### 7.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
 
 ## 8. Road Map
