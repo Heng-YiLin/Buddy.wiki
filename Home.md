@@ -12,28 +12,28 @@ Our work is organised into different phases, covering research, design, prototyp
 
 ### Key Sections:
 
-### 1. [Main Pages](#main-pages)
+### 1. [Main Pages]
    - An overview of the project's goals and progress.
    
-### 2. [Research](#research)
+### 2. [Research]
    - Literature reviews, existing solutions, and insights from interviews.
    
-### 3. [Requirements](#requirements)
+### 3. [Requirements]
    - Problem statement, initial conceptual designs, and requirements gathered during our research phase.
 
-### 4. [Designs](#designs)
+### 4. [Designs]
    - Interaction workflow diagrams, user scenarios, and low-fidelity prototypes to understand how the system is designed.
 
-### 5. [Design Process](#design-process)
+### 5. [Design Process]
    - Breakdown of the design process followed during the project.
 
-### 6. [Stand-Ups](#stand-ups)
+### 6. [Stand-Ups]
    - Meeting notes from team stand-ups with teaching team.
 
-### 7. [Interactive Prototype](#interactive-prototype)
+### 7. [Interactive Prototype]
    - The technicality of the project's latest prototype.
 
-### 8. [Road Map](#road-map)
+### 8. [Road Map]
    - The planned timeline and future steps for Buddy.
 
 ---
