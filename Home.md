@@ -2,7 +2,7 @@ Welcome to the DECO3500 wiki for the group Lonely Students! Here we explore the 
 
 Our main goal with this project is to create local support systems that use technology and in-person support to help immigrant parents feel more integrated and reduce their isolation.
 
-# Buddy: Tackling Loneliness in Immigrant Parenthood
+# Buddy: Addressing Loneliness in Immigrant Parenthood
 
 **Buddy** is a system designed to address loneliness in immigrant parenthood by facilitating connections between immigrant parents and local communities. This project leverages a hybrid approach combining mobile technology and school-based interactions/technology to support immigrant families in forming meaningful connections that can better their lifestyles after migrating to a new home. 
 
