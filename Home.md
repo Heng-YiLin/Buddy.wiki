@@ -39,5 +39,5 @@ Our work is organised into different phases, covering research, design, prototyp
 ---
 
 ## Quick Links:
-- [Design Process](Design-Process)
-- [Ethical Considerations](Ethical Considerations)
+- [Design Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
+- [Ethical Considerations](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
