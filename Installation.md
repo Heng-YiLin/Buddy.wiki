@@ -1,6 +1,10 @@
 * React Expo
 * Google Maps API
 
+Clone git
+npm install
+npx expo start
+
 
 ## Database Schema Design
 The database schema being used for the semi-functional prototype is hosted on UQ Zones, using a PostgREST API. PostgreSQL is the DBMS being used for this prototype. Please see the following image to see the relationships between our database tables.
