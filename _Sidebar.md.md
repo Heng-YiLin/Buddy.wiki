@@ -28,7 +28,7 @@
 ### 5.1 [Design Process](Design-Process)
 
 ## 6. Stand-Ups
-### 6.1 [Daily Stand-Ups](Daily-Stand-Ups)
+### 6.1 [Stand-Ups](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
 ## 7. Interactive Prototype
 ### 7.1 [Installation](Installation) 
