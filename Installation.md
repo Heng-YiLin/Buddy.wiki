@@ -2,7 +2,9 @@
 * Google Maps API
 
 Clone git
+
 npm install
+
 npx expo start
 
 
