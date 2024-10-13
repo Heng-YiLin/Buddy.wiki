@@ -17,12 +17,11 @@
 ### 3.3 [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
 ### 3.4 [Technology Research](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-research)
 ### 3.5 [Refined Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
-#### 3.5.1 [Low-Fidelity Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/System-Requirements-and-Low%E2%80%90Fidelity-Prototyping)
 
 ## 4. Designs
 ### 4.1 [Interaction Workflow Diagram](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
 ### 4.2 [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
-### 4.3 [System requirements and Low fidelity prototyping](https://github.com/Heng-YiLin/DECO3500/wiki/System-requirements-and-low-fidelity-prototyping)
+### 4.3 [System requirements and Low fidelity prototyping](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
 
 ## 5. Design Process Overview
 ### 5.1 [Design Process](Design-Process)
