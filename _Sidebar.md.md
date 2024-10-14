@@ -10,6 +10,7 @@
 ### 2.4 [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Interviews)
 #### 2.4.1 [Immigrant Parent Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Immigrant-Parent-Protocol)
 #### 2.4.2 [Immigrant Child Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Interview-Child-Protocol)
+### 2.5 [Field Observations](https://github.com/Heng-YiLin/DECO3500/wiki/Field-Observations)
 
 ## 3. Conceptual Design
 ### 3.1 [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
