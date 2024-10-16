@@ -18,20 +18,20 @@
 
 ### Calendar Screen
 * functional calendar screen displaying the event happening on the selected date, can drag the calendar for monthly view and filtering events based on categories.
+<img src="https://github.com/user-attachments/assets/a75c566d-7fb0-41c4-90c0-1f28633f341f" width="300" />
 
-<img src="https://github.com/user-attachments/assets/f036c879-04f5-4c3f-8bb3-4" width="300" />
 
 ### Buddy Screen
 * functional list of buddies added, which navigates to their profile page
 * functional refresh and adding/removing of buddies
 * simulated location of nearby buddies
-
-<img src="https://github.com/user-attachments/assets/7efe5c7e-aaef-4409-96a0-fb17469e69a5" width="300" />
-
 * simulated other school visibility
 * match based on the same language (functional)
 
-<img src="https://github.com/user-attachments/assets/88254fd5-cbc1-4ae7" width="300" />
+
+<img src="https://github.com/user-attachments/assets/7efe5c7e-aaef-4409-96a0-fb17469e69a5" width="300" />
+<img src="https://github.com/user-attachments/assets/53f3580b-2870-4645-a7c1-ee6e5e0f4ece" width="300" />
+
 
 ### Forum Screen
 * functional listing, filtering, and adding of forums
@@ -50,10 +50,18 @@
 
 ## video usage of final high fidelity prototype
 
+
 https://www.youtube.com/watch?v=nXFX8u0sx2c&ab_channel=Henrylin
 
 # buddy-physical
 ## Screenshot of final high fidelity prototype
+
+* Simulated time/context aware screen that will only be display information during school pickup time
+* functional QR code takes user to simulated app store page 
+
+<img src="https://github.com/user-attachments/assets/b8af8623-5fbc-4ea7-8a94-9b5c6863d0e6" width="300" />
+
+
 
 ### Home page
 * Functional QR code leading to a simulated app store page
@@ -74,3 +82,7 @@ https://www.youtube.com/watch?v=nXFX8u0sx2c&ab_channel=Henrylin
 * functional wordcloud, generated through compiling words from all forum which is inputed in mobile application
 
 <img src="https://github.com/user-attachments/assets/19ecfb50-cc43-4611-8547-dd3906448e65" width="300" />
+
+### Video demonstration of physical kiosk screen
+
+https://youtube.com/shorts/94U8gBb5Qbo?feature=share 
