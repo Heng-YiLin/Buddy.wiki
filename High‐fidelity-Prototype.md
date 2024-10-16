@@ -6,8 +6,7 @@
 
 * functional registration and sign in page to database
 * collected details will be used and reflected throughout app usage
-
-![5C7901C1-2980-4088-B85B-32D4739175C4](https://github.com/user-attachments/assets/30c69000-a543-4218-bfa0-7c3d732a586f)
+![5C7901C1-2980-4088-B85B-32D4739175C4](https://github.com/user-attachments/assets/30c69000-a543-4218-bfa0-7c3d732a586f |width=100)
 
 ### Home page
 * home page of the application, search bar for events (simulated), open location to find nearby buddies (simulated) 
