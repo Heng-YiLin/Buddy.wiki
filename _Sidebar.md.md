@@ -1,7 +1,8 @@
 # Buddy
 
-## 1. Main Pages
-### 1.1 [Overview](Overview)
+## 1. Design Process Overview
+### 1.1 [Design Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
+### 1.2 [Ethical Considerations](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
 
 ## 2. Research
 ### 2.1 [Literature Reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
@@ -26,18 +27,16 @@
 ### 4.2 [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
 ### 4.3 [Low-Fidelity Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
 
-## 5. Design Process Overview
-### 5.1 [Design Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
-### 5.2 [Ethical Considerations](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
 
-## 6. Stand-Ups
-### 6.1 [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
-### 6.1 [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
-## 7. Interactive Prototype
-### 7.1 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
-### 7.2 [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Contribution)
-### 7.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
+## 5. Stand-Ups
+### 5.1 [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
+### 5.2 [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
-## 8. Road Map
-### 8.1 [Road Map](Road-Map)
+## 6. Interactive Prototype
+### 6.1 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
+### 6.2 [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Contribution)
+### 6.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
+
+## 7. Road Map
+### 7.1 [Road Map](Road-Map)
