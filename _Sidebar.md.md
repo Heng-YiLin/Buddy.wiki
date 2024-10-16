@@ -27,17 +27,16 @@
 ### 4.2 [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
 ### 4.3 [Low-Fidelity Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
 
+## 5. Interactive Prototype
+### 5.1 [High-fidelity prototype](https://github.com/Heng-YiLin/DECO3500/wiki/High%E2%80%90fidelity-Prototype)
+### 5.1 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
+### 5.2 [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Contribution)
+### 5.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
 
+## 6. Stand-Ups
+### 6.1 [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
+### 6.2 [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
-## 5. Stand-Ups
-### 5.1 [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
-### 5.2 [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
-
-## 6. Interactive Prototype
-### 6.1 [High-fidelity prototype](https://github.com/Heng-YiLin/DECO3500/wiki/High%E2%80%90fidelity-Prototype)
-### 6.1 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
-### 6.2 [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Contribution)
-### 6.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
 
 ## 7. Road Map
 ### 7.1 [Road Map](Road-Map)
