@@ -1,5 +1,5 @@
 # Buddy
-
+### [Home](https://github.com/Heng-YiLin/DECO3500/wiki)
 ## 1. Design Process Overview
 ### 1.1 [Design Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
 ### 1.2 [Ethical Considerations](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
