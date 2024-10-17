@@ -1,13 +1,11 @@
 # Common Themes:
 ## Cultural Barriers:
 
-All interviewees highlighted difficulties in adapting to a new culture, including struggles with language and cultural differences. This limited their ability to integrate into local communities.
-Interviewees noted racism and cultural hostility as factors that made integration difficult.
+All interviewees highlighted difficulties in adapting to a new culture, including struggles with language and cultural differences, which limited their ability to integrate into local communities. They also noted that racism and cultural hostility made integration even more challenging.
 
 ## Language Barriers:
 
-Language was a significant challenge for all three interviewees, which limited their social connections and created feelings of isolation.
-An interviewee mentioned feeling powerless due to their poor English skills, others also mentioned language issues in connecting with others.
+Language was a significant challenge for all three interviewees, limiting their social connections and creating feelings of isolation. One interviewee mentioned feeling powerless due to their poor English skills, while others also expressed difficulties in connecting with others because of language issues.
 
 ## Social Isolation:
 
