@@ -6,8 +6,8 @@ ReachOut is a mental health app designed to support individuals facing mental he
 
 
 ## Frolo
-Frolo is a social networking app designed specifically for single parents, enabling them to connect and build a community. The platform allows single parents to share experiences, advice, and support. Users can create profiles, discover local events, and engage in discussions tailored to their unique parenting journeys. By emphasising friendship and community, Frolo provides a safe space for single parents to connect with others who understand their challenges and joys. However, it creates accessibility challenges, particularly for parents in rural or marginalised areas who may have limited opportunities to find local connections.
-(https://www.frolo.com/)
+Frolo is a social networking app designed specifically for single parents, enabling them to connect and build a community. The platform allows single parents to share experiences, advice, and support. Users can create profiles, discover local events, and engage in discussions tailored to their unique parenting journeys. By emphasising friendship and community, Frolo provides a safe space for single parents to connect with others who understand their challenges and joys. However, it creates accessibility challenges, particularly for parents in rural or marginalised areas who may have limited opportunities to find local connections (Frolo, n.d.).
+
 
 ## Peanut
 Peanut is a social networking app created for women, especially those navigating motherhood and fertility. It enables users to connect with others at similar life stages, whether trying to conceive, pregnant, or already mothers. The app offers various features, including chat groups, forums, and shared experiences, helping women find support, advice, and community. While it emphasises creating a safe space for discussions about parenting, health, and relationships, it faces limitations in accessibility for diverse populations, particularly those from lower socioeconomic backgrounds or non-English-speaking communities. This creates cultural barriers that may exclude certain groups  (Peanut, n.d.).
@@ -27,10 +27,14 @@ The reviewed solutions offer valuable resources for parents seeking connection a
 
 Buchanan, E. A., & Ess, C. (2016). ParentCircle: A low-cost solution to facilitate social connections among parents. Proceedings of the 2016 ACM Conference on Designing Interactive Systems (DIS), 1527–1538. https://doi.org/10.1145/3027063.3049271
 
+Frolo. (n.d.). Frolo: The community app for single parents. Frolo. https://www.frolo.com/
+
 Mush. (n.d.). Mush: Find friends for parents near you. Google Play. https://play.google.com/store/apps/details?id=com.cloudwapp.msocial&hl=en_AU
 
 Peanut. (n.d.). Peanut: Connect with other women. Peanut. https://www.peanut-app.io/
 
 ReachOut. (n.d.). ReachOut: Support for mental health. ReachOut. https://reachout.chat/
+
+
 
 
