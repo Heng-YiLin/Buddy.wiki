@@ -1,6 +1,8 @@
-Welcome to the DECO3500 wiki for the group Lonely Students! Here we explore the research, solution and development of our project Buddy.
+Welcome to the DECO3500 wiki for the group Lonely Students! Here we explore the research, solution and development of our project "Buddy".
 
-Our main goal with this project is to create local support systems that use technology and in-person support to help immigrant parents feel more integrated and reduce their isolation.
+![buddy-logo](https://github.com/user-attachments/assets/4643d9ce-8b5b-4dee-8988-435d37c1a240)
+
+We have identified the challenges that immigrant parents face, especially when it comes to feelings of loneliness and social isolation in new communities. Cultural differences, language barriers, and a lack of social support networks can make it hard to connect with others. That’s why we’ve created Buddy, a unique system that combines mobile technology and in-person support to help immigrant parents build meaningful connections and feel more at home.
 
 # Buddy: Addressing Loneliness in Immigrant Parenthood
 
@@ -8,35 +10,37 @@ Our main goal with this project is to create local support systems that use tech
 
 ## Project Overview
 
-Our work is organised into different phases, covering research, design, prototyping, and implementation. You can navigate through each section below for detailed insights into the project's evolution.
+Our work is organised into different phases: research, design, prototyping, and implementation. You can navigate through the sections using the custom navbar on the right or below, where you'll find detailed insights into the project's evolution.
 
 ### Key Sections:
 
-### 1. Main Pages
-   - An overview of the project's goals and progress.
-   - Design Process
-   - Breakdown of the design process followed during the project.
+### 1. Design process overview
+   - [Design Process - An overview of the project's goals and design Process as well as a breakdown of the design process followed during the project.](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
+   - [Ethical consideration - an assessment of ethical risks, implications, and impacts, using the Ethics for Interaction Design framework to guide responsible design decisions and mitigate potential risks in the project's widespread adoption.](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
    
 ### 2. Research
-   - Literature reviews, existing solutions, and insights from interviews.
+   - [Literature reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
+   - [Existing solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)
+   - [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Congregated-Insights-from-Interviews)
+   - [Observation](https://github.com/Heng-YiLin/DECO3500/wiki/Field-Observations)
    
-### 3. Requirements
-   - Problem statement, initial conceptual designs, and requirements gathered during our research phase.
+### 3. Conceptual Design
+   - [Problem statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
+   - [Initial conceptual designs](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
+   - [Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
+   - [Refined conceptual design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
 
 ### 4. Prototype Design
-   - Interaction workflow diagrams, user scenarios, and low-fidelity prototypes to understand how the system is designed.
+   - [Interaction workflow diagrams](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
+   - [User scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
+   - [Low-fidelity prototypes](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
+   - [High-Fidelity prototype](https://github.com/Heng-YiLin/DECO3500/wiki/High%E2%80%90fidelity-Prototype)
 
 ### 5. Interactive Prototype
-   - The technicality of the project's latest prototype.
+   - [Final Interactive Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Interactive-Prototype)
 
 ### 6. Stand-Ups
-   - Meeting notes from team stand-ups with teaching team.
-
-### 7. Road Map
-   - The planned timeline and future steps for Buddy.
+   - [Stand up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
+   - [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
 ---
-
-## Quick Links:
-- [Design Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
-- [Ethical Considerations](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
