@@ -14,6 +14,8 @@ The mobile component will complement the physical system’s functionalities by 
 Additionally, the mobile system supports the core functionality of the "Buddy" feature, which is a system connecting immigrant parents with local parents who are similar with the area, culture, and language, this functionality is proven to be vital in building connection as indicated in 2.3 and 2.1. These connections provide educational, emotional, and social support, helping immigrant parents navigate their new environment more easily.
 
 
+# System Paradigm
+This system paradigm outlines the design principles and frameworks for developing technology that supports immigrant parents in building and maintaining strong parent-child relationships, enhancing communication, and integrating into their new cultural environment in order to alleviate loneliness and isolation. Conclusion derived from literature research, further detailed in 3.4.
 ## Core Principles
 ### Technological Accessibility
 
@@ -73,7 +75,6 @@ Deriving or creating system similar to WhatsApp or Facebook that most parents ar
 * User Profiles
 > Users should have personal profiles where they can manage their preferences, such as language settings, event interests, and buddy-up pairings, allowing for a more personalised experience (2.1 & 2.2).
 
-# System Paradigm
-This system paradigm outlines the design principles and frameworks for developing technology that supports immigrant parents in building and maintaining strong parent-child relationships, enhancing communication, and integrating into their new cultural environment in order to alleviate loneliness and isolation. Conclusion derived from literature research, further detailed in 3.4.
+
 
 
