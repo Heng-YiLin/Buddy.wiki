@@ -1,23 +1,25 @@
-The system is a community-focused platform designed to alleviate loneliness among immigrant parents by fostering connections within school communities. It comprises a mobile application and physical interactive kiosks placed in and around schools. The primary features include a Buddy-Up system, Calendar, Forum, Interactive Map, and Data Visualisations.
+The system is a community-focused platform designed to alleviate loneliness among immigrant parents by fostering connections within school communities. It comprises a mobile application and physical interactive kiosks placed in and around schools. The primary features include a Buddy system, Calendar, Forum, Interactive Map, and Data Visualisations. The refined conceptual model design build on and details further on top the initial conceptual modal design in 3.2.
 
-The proposed system directly addresses the issue of loneliness among immigrant parents by creating multiple channels for connection and engagement within their immediate school community. The Buddy-Up system fosters personal relationships by pairing parents with similar backgrounds or interests, mitigating feelings of isolation. The Calendar and Forum features provide platforms for community involvement and information exchange, empowering parents to participate actively in communal activities and discussions. The inclusion of an interactive map and data visualisations not only celebrates the community's diversity but also reassures immigrant parents that they are not alone in their experiences. By bridging digital and physical interactions through the mobile app and interactive kiosks, the system ensures accessibility and encourages continuous engagement. 
+The proposed hybrid system directly addresses the issue of loneliness among immigrant parents by creating multiple channels for connection and engagement within their immediate school community. The Buddy system fosters personal relationships by pairing parents with similar backgrounds or interests, mitigating feelings of isolation. The Calendar and Forum features provide platforms for community involvement and information exchange, empowering parents to participate actively in communal activities and discussions. The inclusion of an interactive map and data visualisations not only celebrates the community's diversity but also reassures immigrant parents that they are not alone in their experiences. By bridging digital and physical interactions through the mobile app and interactive kiosks, the system ensures accessibility and encourages continuous engagement, alleviate the issue of isolation and loneliness in immigrant parents.
 
 # Mobile Application
 
-* ### Buddy-Up System
+The mobile component will complement the physical system by providing access to the same event calendar, enabling parents to view location-specific information related to their school communities and discover nearby events. The app empowers users to create and share their own events, fostering parent or shcool organised activities visible to the broader community. However, adding events directly on the physical screen has been removed to prevent potential misuse, as the screen will be easily accessible to children, as noted in Section 2.5.
 
 **Functionality:** Allows immigrant parents to pair up with other parents—either locals or those sharing similar backgrounds.
 
-**Purpose:** Facilitates one-on-one connections for assistance, friendship, and communication, empowering users to seek support in their new environment.
+**Purpose:** Facilitates real life connections for assistance, friendship, and communication, empowering users to seek support in their new environment (3.2).
 
 **Features:**
 * Profile creation with personal interests, languages spoken, and cultural background.
 * Matching algorithm to suggest potential buddies based on commonalities.
 * In-app messaging for secure communication.
+* Forums for asynchronous communication 
 
 ***
 
 ### Calendar System
+A community building features justified in initial conceptual model design 3.2.
 
 **Functionality:** Displays public events organised within the school community.
 
@@ -27,7 +29,7 @@ The proposed system directly addresses the issue of loneliness among immigrant p
 * Event listings with details, dates, and locations.
 * Ability to RSVP and add events to personal calendars.
 * Group chats for event participants.
-
+* Filter by categories
 
 ***
 
@@ -39,7 +41,9 @@ The proposed system directly addresses the issue of loneliness among immigrant p
 
 **Features:**
 * Topic categories relevant to immigrant parents.
-* Search functionality to find specific discussions. (Potentially, may forego)
+* Search functionality to find specific discussions.
+* Filter by categories
+* Reporting misconduct
 
 ***
 
@@ -59,20 +63,21 @@ The proposed system directly addresses the issue of loneliness among immigrant p
 
 ### World Map of Family Origins
 
-**Functionality:** A visual display of where students' families originate.
+**Functionality:** A visual display of users' originate.
 
-**Purpose:** Reinforces the sense of belonging and showcases community diversity.
+**Purpose:** Reinforces the sense of belonging and showcases community diversity, potentially alleviate the isolation through understanding presense of other or similar culture.
 
 **Features:**
 * Touchscreen interactions to explore different regions.
+* Time sensitive on, off
 
 ***
 
 ### Word Cloud/Data Visualisations
 
-**Functionality:** Displays trending topics or common feelings among parents.
+**Functionality:** Displays trending topics or common feelings among parents, asynchronous communication.
 
-**Purpose:** Provides insights into the community's interests and concerns.
+**Purpose:** Provides quick visual insights into the community's interests and concerns.
 
 **Features:**
 * Real-time updates of popular discussion topics.
@@ -124,4 +129,4 @@ The proposed system directly addresses the issue of loneliness among immigrant p
 # System requirements and low fidelity-prototyping
 Based on the Functional and Non-Functional Requirements derived from the conceptual model, the team was able to translate these into detailed system requirements. This transformation ensured that the technical specifications aligned with the overall project goals. As a result, the system requirements provided a structured framework that informed and guided the creation of the low-fidelity prototype. This allowed the team to approach the design process with a clearer understanding of the system's needs, ensuring that early design iterations were more focused and aligned with the desired outcomes. 
 
-For a clear understanding of how we developed our low-fidelity prototype given our refined requirements, please see this [link](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype).
+Further exploration of the developed our low-fidelity prototype with the refined  requirements is demonstrated in 4.3 Low-Fidelity prototype.
