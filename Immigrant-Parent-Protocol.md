@@ -1,3 +1,5 @@
+This interview protocol aims to explore the experiences of immigrant parents regarding loneliness, support networks, and the impact of their move to a new country, particularly focusing on their feelings, strategies for connection, and challenges faced during the transition.
+
 **Potential Interview Questions**
 
 Introduction: This interview is being conducted for the course DECO 3500. My team and I are investigating loneliness experienced by immigrant parents. In this interview, I will be asking questions about this topic. Please feel free to skip a question or end the interview at any time. 
