@@ -1,6 +1,9 @@
 # Interview Analysis
 This analysis draws upon the common themes identified across multiple interviews with immigrant families. The interviews explore the experiences of parents and children who have navigated the challenges of settling in Australia. The key themes highlight language barriers, cultural isolation, the role of children in bridging social gaps, and the emotional impact of these experiences. 
 
+See 2.4 for full interview transcripts and individual interview theme identification and conclusions.
+See 2.4.1 and 2.42 for interview protocols.
+
 # Common Themes:
 ## Language Barriers:
 Language played a pivotal role in creating barriers for immigrants. Interviewees consistently cited language proficiency as a major obstacle to forming social connections and accessing resources. For instance, in Interview C, an immigrant parent stated: "It was difficult to find my feet because my English wasn’t too good. I just had school English". This was further supported in Interview A, where a child remarked: "My dad struggled because he wasn’t fluent in English, and it was a massive barrier for him" to integrate to Australia.
