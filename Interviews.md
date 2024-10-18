@@ -5,9 +5,9 @@ Interviews summaries, themes and transcript are all noted below.
 - [Interview A (Child of Immigrant Parents)](#interview-a-child-of-immigrant-parents)
 - [Interview B (Child of Immigrant Parents)](#interview-b-child-of-immigrant-parents)
 - [Interview C (Immigrant Parent)](#interview-c-immigrant-parent)
-- [Interview D](#interview-d-immigrant-parent)
-- [Interview E](#interview-e)
-- [Interview F](#interview-f)
+- [Interview D (immigrant parent)](#interview-d-immigrant-parent)
+- [Interview E (Immigrant Parent)](#interview-e)
+- [Interview F (Immigrant Parent)](#interview-f)
 
 # Interview A (child of immigrant parents)
 ## Summary
