@@ -1,3 +1,4 @@
+# Ethics, Security, and Data Privacy
 Throughout the development of the Buddy platform, we relied on a comprehensive ethical framework drawn from the work of Lian Loke and Ben Matthews (Loke & Matthews, 2020). Their framework outlines six key aspects of ethical decision-making that guided our design and implementation processes:
 
 1. **Awareness** – The capacity to recognise and differentiate between conflicting sets of values (personal, professional, users/stakeholders, business, society/culture).
@@ -15,7 +16,9 @@ In developing the Buddy platform, we navigated the diverse and sometimes conflic
 
 **How We Met This Requirement**: Through comprehensive user research, including interviews and surveys, we gained insight into the cultural backgrounds, needs, and values of immigrant parents and other stakeholders. This helped us recognise ethical challenges such as cultural insensitivity, bias in representation, and privacy concerns. We included multilingual support in our design that would go beyond basic translation, incorporating cultural nuances to ensure that the platform felt welcoming and respectful. Additionally, we designed the platform to give users control over how much personal information they shared, making all fields except for essential authentication details optional. This empowered users to engage with the platform at their own comfort level and can be seen in Figure 1.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/679b0fc6-d7a1-41ff-9b0e-bb689533fa2b/dc515037-2ca3-48cd-90f0-395300e3b0e1/image.png)
+![image](https://github.com/user-attachments/assets/c73fa433-c60e-4a7d-ab13-146cd2524c51)
+
+*Figure 1: Sign-Up Screen on Mobile Display*
 
 To prevent cultural marginalisation, we ensured that no one cultural group dominated the visual or interaction design. By avoiding culturally specific symbols, colours, or language, and offering a neutral, user-centric interface, we fostered inclusivity. This design allows users to customise interactions based on their own cultural preferences, such as opting out of sharing information that they may perceive as sensitive.
 
@@ -27,7 +30,7 @@ To prevent cultural marginalisation, we ensured that no one cultural group domin
 
 Throughout the development process, we had to articulate and balance different viewpoints and value systems. This meant reasoning through the diverse needs of our users and stakeholders and deciding how best to design a platform that would meet their varied needs without compromising on ethical principles.
 
-**How We Met This Requirement**: One significant ethical dilemma we faced was whether to prioritise digital interactions or promote in-person connections. Some parents preferred digital interactions for convenience and anonymity, while others sought real-world connections to overcome social isolation. We articulated these competing values and designed a hybrid model that facilitated digital communication for ease of access but also encouraged in-person meetups through events and community building features. This balanced the convenience of online tools with the emotional need for face-to-face interactions.
+**How We Met This Requirement**: One significant ethical dilemma we faced was whether to prioritise digital interactions or promote in-person connections. Some parents preferred digital interactions for convenience and anonymity, while others sought real-world connections to overcome social isolation. We articulated these competing values and designed a hybrid model that facilitated digital communication for ease of access but also encouraged in-person meetups through events and community building features. This balanced the convenience of online tools with the emotional need for face-to-face interactions. We supported this by integrating both a mobile system that is accessed via users' phones, and a physical screen that can be seen when attending schools for pick-up/drop-off of children.
 
 **Why This is Core**: Articulating these competing values ensured that the Buddy platform could serve multiple stakeholders without compromising its ethical foundation. By reasoning through these ethical dilemmas, we created a system that balanced operational efficiency with user-centred design.
 
@@ -37,11 +40,15 @@ Throughout the development process, we had to articulate and balance different v
 
 We proactively anticipated potential misuses and unintended consequences of the Buddy platform. This involved considering not only how the platform would be used as intended but also how it might be misused or exploited by bad actors.
 
-**How We Met This Requirement**: One of the most significant risks we anticipated was the possibility of data breaches. As the platform involved sensitive information such as parent identities, school details, and event locations, we recognised that hacking attempts could lead to severe consequences, such as hate crimes or fraud.  If our system were to be deployed, we planned to implement encryptions for all personal data and communications, minimising the risk of exposure even in the event of a security breach. Additionally, we limited the collection of personally identifiable information (PII) to only what was necessary for facilitating connections and managing events.
+**How We Met This Requirement**: One of the most significant risks we anticipated was the possibility of data breaches. As the platform involved sensitive information such as parent identities, school details, and event locations, we recognised that unethical behaviour could lead to severe consequences, such as hate crimes or fraud. If our system were to be deployed, we planned to implement encryptions for all personal data and communications, minimising the risk of exposure even in the event of a security breach. Additionally, we limited the collection of personally identifiable information (PII) to only what was necessary for facilitating connections and managing events.
 
-Another challenge was preventing bias in the buddy-matching feature. If left unchecked, the algorithm might have promoted homogeneity by matching users based on similar backgrounds. We refined the algorithm to prioritise diversity while also giving users the option to filter connections based on preferences such as language, location, or shared interests. This ensured that the system promoted both cross-cultural and mono-cultural connections, depending on the user’s preferences.
+Another challenge was preventing bias in the buddy-matching feature. If left unchecked, the system might have promoted homogeneity by matching users based on similar backgrounds. We refined the system to prioritise diversity while also giving users the option to filter connections based on preferences such as language, location, or shared interests. This ensured that the system promoted both cross-cultural and mono-cultural connections, depending on the user’s preferences, and can be seen in Figure 2.
 
-Finally, we foresaw potential accessibility issues. We recognised that not all immigrant parents would be equally familiar with technology, so we made sure the platform was accessible to all users by designing an intuitive, user-friendly interface. We followed key design principles such as consistency, ensuring that buttons, icons, and navigation patterns were uniform across the platform; simplicity, minimising the number of steps required to complete tasks; and visibility, making important features and actions clearly visible to users at all times. We also applied the principle of feedback, providing immediate responses to user actions (e.g., notifications for upcoming events through the calendar or confirmations when a task is completed) to reduce confusion. To further enhance accessibility, we would look to be integrating tutorials and customer support (in the form of FAQs) in multiple languages, helping users with different language backgrounds to easily navigate and interact with the platform.
+![image](https://github.com/user-attachments/assets/e866bd67-58cd-4cbc-ac0d-0907ed3c0b14)
+
+*Figure 2: Buddies Screen in Mobiler Display*
+
+Finally, we foresaw potential accessibility issues. We recognised that not all immigrant parents would be equally familiar with technology, so we made sure the platform was accessible to all users by designing an intuitive, user-friendly interface. We followed key design principles such as consistency, ensuring that buttons, icons, and navigation patterns were uniform across the platform; simplicity, minimising the number of steps required to complete tasks; and visibility, making important features and actions clearly visible to users at all times. We also applied the principle of feedback, providing immediate responses to user actions (e.g., notifications for upcoming events through the calendar) to reduce confusion. To further enhance accessibility, we would look to be integrating tutorials and customer support (in the form of FAQs) in multiple languages, helping users with different language backgrounds to easily navigate and interact with the platform.
 
 **Why This is Core**: Anticipating these risks was essential for creating a safe and inclusive platform. Addressing concerns about data security and bias ensures that users could trust the platform to respect their privacy and foster meaningful, cross-cultural connections.
 
@@ -51,7 +58,7 @@ Finally, we foresaw potential accessibility issues. We recognised that not all i
 
 We actively advocated for ethical principles throughout the project, ensuring that user privacy, security, and cultural inclusivity were not just considered but prioritised in every aspect of the design process.
 
-**How We Met This Requirement**: From the outset, we advocated for strong data security and user privacy. We ensured that the platform adhered to the **Privacy Act 1988,** providing users with control over what information they chose to share. For example, the sign-up process only required authentication details, while other personal data, such as location or interests, was optional and customisable by the user. On top of this, our system would implement encryption for sensitive data if this were to be deployed.
+**How We Met This Requirement**: From the outset, we advocated for strong data security and user privacy. We ensured that the platform adhered to the Privacy Act 1988 (Office of Parliamentary Counsel, Canberra, 2024), providing users with control over what information they chose to share. For example, the sign-up process only required authentication details, while other personal data, such as location or interests, was optional and customisable by the user. On top of this, our system would implement encryption for sensitive data if this were to be deployed.
 
 We also championed cultural inclusivity by ensuring that the platform supported multiple languages and avoided culturally biased design elements. Our UI design was intentionally neutral, and we worked closely with our primary stakeholders through our user research and evaluations to ensure that our implementation of these translation services was not just accurate, but also culturally appropriate. We consistently advocated for a design that felt welcoming and accessible to parents from all backgrounds.
 
@@ -65,7 +72,7 @@ We took concrete actions to ensure that the ethical principles we advocated for 
 
 **How We Met This Requirement**: To secure user data, we planned to implement multi-factor authentication and encryption for all sensitive information, such as event locations and personal profiles. This protected users’ data from unauthorised access while giving them control over the information they chose to share.
 
-On the inclusivity front, we ensured that the platform was culturally appropriate and easy to use for people with a lower level of digital literacy. This was done through our multiple iterations of surveys, interviews, and evaluations as we worked closely with stakeholders to provide features that are easy to understand as they link up with the users existing mental model of how everything should operate. The buddy-matching filter allowed users to connect with others based on language, interests, or background, while also promoting cross-cultural exchanges for users who wanted to expand their social networks.
+On the inclusivity front, we ensured that the platform was culturally appropriate and easy to use for people with a lower level of digital literacy. This was done through our multiple iterations of surveys, interviews, and evaluations as we worked closely with stakeholders to provide features that are easy to understand, linking up with the users existing mental model of how everything should operate. The buddy-matching filter allowed users to connect with others based on language, interests, or background, while also promoting cross-cultural exchanges for users who wanted to expand their social networks, as seen in Figure 2.
 
 **Why This is Core**: Taking concrete action on our ethical commitments was critical to the platform’s success. By implementing these measures, we ensured that the Buddy platform was secure, inclusive, and accessible to all users, regardless of their cultural background or technological proficiency.
 
@@ -109,6 +116,7 @@ While we took deliberate actions to meet ethical requirements, future iterations
 
 - Loke, L., & Matthews, B. (2020). Scaffolding of Interaction Design Education Towards Ethical Design Thinking. *Design Science and Innovation*, 165–181. https://doi.org/10.1007/978-981-15-5780-4_8
 - ACS. (2023). *Ethic and Discipline*. Www.acs.org.au. https://www.acs.org.au/memberships/professional-ethics-conduct-and-complaints.html
+- Office of Parliamentary Counsel, Canberra. (2024). Privacy Act 1988. https://www.legislation.gov.au/C2004A03712/latest/text
 
 ## Appendix
 
