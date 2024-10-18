@@ -39,6 +39,3 @@
 ### 6.1 [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
 ### 6.2 [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
-
-## 7. Road Map
-### 7.1 [Road Map](Road-Map)
