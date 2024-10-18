@@ -4,6 +4,10 @@ Stack:
 - PostgREST
 - PostgreSQL
 
+** Google Map API is not in the Git repository due to it required linking with bank accounts **
+* This may result in the physical application to not work without Google API code, to see usage refer to video demonstration in interactive prototype 5.1.
+* If user have Google map api, remove the usage of .env file (not supported with expo) replace API placeholder with your own. 
+
 To run our app:
 - Clone git
 - npm install
