@@ -70,25 +70,25 @@ User 1: maybe it could be used for after-school sports, carpooling or finding vo
 
 ## Themes and Quotes
 
-**Benefiting the School Community **
+**Benefiting the School Community**
 
-_*“We always find it beneficial to the students when parents get involved and I think this could really help with that”* _
+**_“We always find it beneficial to the students when parents get involved and I think this could really help with that"_**
 
-_*“the more parents are involved the better the community and school spirit is.”*_
+_*“The more parents are involved the better the community and school spirit is.”*_
 
-Multiple primary school teachers indicated that the platform could be useful in facilitating parent-school partnerships and provide a secondary benefit to students.
+Multiple primary school teachers indicated that the platform could be useful in facilitating parent-school partnerships and providing a secondary benefit to students.
 
-**Logistical issues with Physical Screen **
+**Logistical issues with Physical Screen**
 
-_*“It [the physical screen] would be more successful because people weren't on their phones as much. “*_
+**“It [the physical screen] would be more successful because people weren't on their phones as much. “_**
 
-_*“It would probably take a fair bit of maintenance as well which the teacher would not realistically have time to do.”*_
+**_"It would probably take a fair bit of maintenance as well which the teacher would not realistically have time to do.”_**
 
 A school staff member did not envision the physical screen being highly used due to the central focus on mobile phones. There were also some concerns about the upkeep of the physical screen.
 
 **Physical Screen Appropriate for Prep-Grade 2**
 
-_*“Particularly in the younger year levels, it would work well, for example, a screen at the prep pick-up would work really well because parents come to the gate to pick up their kids.”*_
+_**“Particularly in the younger year levels, it would work well, for example, a screen at the prep pick-up would work really well because parents come to the gate to pick up their kids.”**_
 
 From the interviews, it was noted that physical screens would be most effective in Prep-Grade 2 where parents come to the pickup zone rather than waiting in the car as the parents of older year levels do. However, the mobile app would be useful for Prep through to Year 12.
 
@@ -96,4 +96,4 @@ From the interviews, it was noted that physical screens would be most effective 
 
 * Receiving insight from teachers that they anticipated Buddy to have a positive impact on parents, students and the school community was valuable feedback and indicates the current features and design are appropriate for the purpose.
 * One aspect not yet considered in the creation of the MVP is who is responsible for the upkeep of the physical screen, which is a concern raised during evaluation sessions. This would be something to investigate if Buddy were to be implemented in schools. Given user’s high use levels of mobile phones, prioritising the functionality and usability of the mobile app is vital.
-When planning where the physical screen would be located, prioritising younger year levels (prep to grade 2) would be ideal, based on teacher insights. Additionally, investigating touch points frequented by parents of older students e.g. Grade 3 - Grade 12 would be a future direction to investigate (potentially front office, Outside School Hours Care pick-up area etc.).
+* When planning where the physical screen would be located, prioritising younger year levels (prep to grade 2) would be ideal, based on teacher insights. Additionally, investigating touch points frequented by parents of older students e.g. Grade 3 - Grade 12 would be a future direction to investigate (potentially front office, Outside School Hours Care pick-up area etc.).
