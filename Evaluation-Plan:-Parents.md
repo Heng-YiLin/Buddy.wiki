@@ -24,9 +24,30 @@ The evaluation includes one key feature of the Buddy-Up mobile application:
 ## Setting the Scene:
 Imagine you are outside the school, arriving 10 minutes early for school pickup. You see a physical screen and are interested in learning more.
 ### Task 1: Explore the Physical Screen 
-Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=450-1918&node-type=frame&t=ocHo1L0ziNWJt8mw-1&scaling=scale-down&content-scaling=fixed&page-id=81%3A481&starting-point-node-id=450%3A1918&share=1&show-proto-sidebar=1
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=450-1918&t=hOI6gdHhwEhu7niY-1
 
 1. Please locate the interactive map screen.
-1. Please locate the calendar screen.
-1. Please locate the QR code.
+2. Please locate the calendar screen.
+3. Please locate the QR code.
+
+### Task 2: Explore the Map Screen 
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=439-780&node-type=frame&t=hzRazAps73KhnULQ-1&scaling=scale-down&content-scaling=fixed&page-id=81%3A481&starting-point-node-id=439%3A780&share=1&show-proto-sidebar=1
+1. Go to the interactive map screen. 
+2. Please locate your cultural background (Australia) and explore.
+
+### Task 3: Explore the Calendar Screen
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=439-1198&node-type=frame&t=VxrPCgOtQAucZoxm-1&scaling=scale-down&content-scaling=fixed&page-id=81%3A481&starting-point-node-id=439%3A1198&share=1&show-proto-sidebar=1
+
+1. You notice that Book Week is coming up in 2 weeks on the school's calendar. Can you explore the calendar to find more details about the event?
+
+### Task 4: Scan the QR Code
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=450-1918&t=hOI6gdHhwEhu7niY-1
+1. You are interested in joining the application. Can you please download the application?
+
+### Possible follow-Up questions for tasks 1 - 4:
+1. What do you think the map could reveal about the school community, and how might that impact you?
+2. How do you imagine using this map over time? What might it tell you about other parents or the school?
+3. What kind of emotions did the map evoke for you? Could it change the way you see your role in the community?
+4. If you had access to the calendar regularly, what sorts of things would you use it for, and how do you think it might shape your involvement with the school?
+
 
