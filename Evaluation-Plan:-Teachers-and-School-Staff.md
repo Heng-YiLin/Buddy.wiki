@@ -52,10 +52,10 @@ View this: https://www.figma.com/proto/LjDEqUzuitm3JDmmtUc1q2/DECO-3500?node-id=
 **Initial Exploratory Questions:**
 * What technological channels, or alternate methods, do you use to communicate with parents and foster parent engagement? User 1: We have a class website that all parents in the class access and we post news, requests and events on that website. Parents have a login code so only they can access that. We have class representatives who are parents and they sometimes organise social events or they ask for volunteers for fetes and events etc. So for Buddy-Up, a class parents representative would be a good person to engage with Buddy-Up and get people signed up. As teachers in schools, we are not allowed to give parent details and phone numbers to other parents so it's up to the parents to organise and connect. 
 * How involved do you feel parents are at your school in general? User 1: I think they're quite involved. It depends on the year level though. Particularly for those year levels that aren't as involved, Buddy-Up would be good. 
-* What strategies do you use to boost parent engagement? User 1: The buddy-up rep could come and talk to the school at the beginning of the year to encourage parents to use it. Or the school can include it in an information email. 
+* What strategies do you use to boost parent engagement? User 1: The Buddy rep could come and talk to the school at the beginning of the year to encourage parents to use it. Or the school can include it in an information email. 
 
 **System Exploration Questions:**
-* How can you imagine Buddy-Up being useful to you? User 1: the more parents are involved the better the community and school spirit is. If you have a connected group of parents that are invested in their children's education then the partnership between parents and school is strengthened and the children are benefited. 
+* How can you imagine Buddy being useful to you? User 1: the more parents are involved the better the community and school spirit is. If you have a connected group of parents that are invested in their children's education then the partnership between parents and school is strengthened and the children are benefited. 
 * Are there any additional features that you would like to see in a platform like Buddy-Up?
 User 1: no not really, there seem to be a lot of features already. Maybe there are ways you could encourage high school parents to use it as well, e.g. parents of grade 7 children when they start their new school, or if a student joins the school in a later year level as well. 
 
@@ -67,24 +67,8 @@ User 1: the school I work at has a welcome BBQ for new parents and then we have 
 User 1: maybe it could be used for after-school sports, carpooling or finding volunteer coaches. Parents and sports staff could use it. 
 
 
-Primary Users: Immigrant parents
 
-Themes and Quotes
-
-*“I find it a bit daunting to send a friend request but I think if someone requested me I would say yes.”*
-
-One user expressed that sending a friend request seemed intimidating, and suggested a support process for facilitating connection.
-
-*“At first I was concerned about putting my details on the internet… but I’m happy to know that only other school parents will be able to see my profile”*
-
-Another user indicated hesitance around sharing personal information (such as their name and home country), however, felt reassured that only other parents from their school community could view this information.
-
-Design Insights and Considerations
-
-- Anxiety around sending friend requests is a topic that was discussed throughout evaluations. Finding a solution that minimises the stress around sending friend requests would be something to explore in future iterations. Perhaps removing the request feature completely and allowing users to chat with anyone in their school community could be an avenue to explore. This may assist in breaking down the barriers that people perceive when making new friendships.
-- The social feature evaluation sessions have reinforced the importance of data privacy and the value that users place on knowing their personal information is protected and can only be viewed within their school community. Providing users with choice and control regarding what happens to their data is vital, and features such as asking users whether they want to share their location reinforce this.
-
-Insight
+## Themes and Quotes
 
 **Benefiting the School Community **
 
