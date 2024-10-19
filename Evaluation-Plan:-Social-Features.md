@@ -1,5 +1,3 @@
-4 CONDUCTED
-
 ## Purpose of the Evaluation:
 
 
