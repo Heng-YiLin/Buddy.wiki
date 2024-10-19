@@ -88,3 +88,44 @@ Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?
 5. If you were to engage with these tools more regularly, what kind of community building do you think could happen?
 6. How do you think these features (the word cloud, map, forum) could evolve to better reflect or support your needs as a parent?
 7. What aspects of this system do you think would help you feel more engaged with other parents and school events, and how?
+
+# Themes and Quotes
+## Community Connection
+Parents are interested in how the system can help them connect with other parents, especially by understanding the diversity within the school community. For these parents, the ability to visualise diversity through the map can foster a sense of belonging and shared experience, but there are concerns about how it might affect them emotionally if not handled well. Further, through the interviews, it was revealed that parents value tools that help them better understand and connect with others in the school community. However, they are sensitive to how data, such as in the word cloud, might shape their view of the community outside the school.
+### Supporting Evidence:
+* "I can see that from the map, that being a diverse community. So we parents and we kids have a better understanding of each other."
+* "I am really concered on how that if that visualisation had only negative words, how someone walking past and catch a glimpse may think about the school"
+
+## Convenience
+Parents appreciate tools that are easy to access, especially how they can remain informed about upcoming events without having to check their calendars.  If a feature, like a word cloud, is too complex or unclear, it risks alienating users, as identified in the interviews, where some did not recognise that it was a data visualisation, just simply words on the screen. Parents also appreciate the convenient positioning of the physical screen, showing that they don't want to go out of their way to engage with the system.
+### Supporting Evidence:
+* "I am finding it really hard to understand what this screen is, its just a bunch of words people have said about book week?"
+* "I do like how I can get this reminder about events from the screen; sometimes it's just so hard to remember or even note down things happening."
+* "Why are there so many emotions?"
+* "What is this, I don't know"
+* "Really liked how the screen was positioned in a place where they did not need to put effort into seeing it."
+* Time on task that was conducted for the task 1 in scenario 3 user spend on average 2 minutes before making some inference that this was a data visualisation, with some expressing they did not know what they were looking at.
+
+## Facilitating communication
+Parents view the forum as a potential space for meaningful dialogue, both before and after events. It can help them stay informed and share their thoughts, contributing to the school's ongoing discussions. However, some parents noted that they might not always have the time to go through lengthy threads or discussions, so a feature summarising key points or updates would be valuable for keeping them informed without requiring them to read every conversation.
+### Supporting Evidence:
+* "It's good that through the comments, I will be aware of what's happening, and I can fix it on time before going to the event."
+* "When the parents will see that these posts are meaningful... the relationships of parents on these forums really matter."
+* "I don't always have time to go through all the comments, so it would be good to have a summary or something to keep me updated without reading everything."
+
+## Contributing
+Parents appreciate the calendar as a tool for organising their schedules and staying updated on school events. However, interestingly, there were some discussions in the interviewees’ responses on how the screen caters to all graders rather than their desire for the system to allow more targeted involvement, such as organising events by grade level. Further, if it were more specific, they would be open to contributing to the calendar by adding events rather than assuming it would become a whole school event.
+### Supporting Quotes:
+* "I will use it for planning ahead, making my schedules, and if I'm working, then I will be like a better adjusted to work and life balance."
+* "So if I create an event, the whole school can see on the calendar? How do I prevent that? … I feel like I wouldn't feel secure in creating events by accidentally slipping on saying it's a school-wide event."
+
+## School Communication with parents
+Parents expressed the potential for the system's data (e.g., feedback from the forum, word cloud insights) to be used by the school to improve its communication and outreach, mainly through more targeted emails, as they have found emails from the school to be generic. They still expressed their openness to the idea of the school using the data gathered from the system to improve communications. However, they still rely on familiar forms of communication like email, which they see as the main method for staying updated.
+### Supporting Quotes:
+* "Definitely thought that this data being sent to the school could be used in improving events or marketing techniques in the emails the school sends out."
+
+## Changing perspectives 
+Interestingly, interviewees expressed how their views could evolve through their interactions with the system. By seeing the thoughts and feedback of other parents in the forum and word cloud, they might reassess their own perspectives, especially if they've missed information or initially held a different viewpoint. It really highlights how parents are open to shifting their views based on what they learn from other parents. They see the system as a way to correct gaps in their understanding or adjust their opinions based on the perspective of parents they do not usually or ever interact with.
+Supporting Quotes:
+* "If I have missed out on something, I will get that information, and I'll try looking into it."
+* "It might change my perspective as well if I am having a negative perspective."
