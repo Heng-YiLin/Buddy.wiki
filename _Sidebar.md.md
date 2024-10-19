@@ -16,7 +16,7 @@
 ## 3. Conceptual Design
 ### 3.1 [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
 ### 3.2 [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
-### 3.3 [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
+### 3.3 [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
 ### 3.4 [Technology Research](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-Research)
 ### 3.5 [Location Justification](https://github.com/Heng-YiLin/DECO3500/wiki/Location-Justification)
 ### 3.6 [Social and Mobile Justification](https://github.com/Heng-YiLin/DECO3500/wiki/Social-and-Mobile-Justification)
