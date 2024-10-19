@@ -1,4 +1,4 @@
-4 TO BE CONDUCTED
+4 CONDUCTED
 
 ## Purpose of the Evaluation:
 
