@@ -1,14 +1,9 @@
-* Consider this a top-level narrative of the design work you have carried out,
-curated from the day-to-day documentation of the work completed. 
-* You will also need to document your evaluations with
-users, methods you have selected and any analysis of evaluation data
-Conference poster & Promotional Material: link to this up front so we see it first;
-• Link to the prototype, and instructions for how to deploy and use it, including any login
-credentials;
-• Summary: what is the problem/opportunity space and how did you address it?
-• Process: how did you tackle this problem? Use images and extended captions to explain
-the design process and how your ideas evolved. Mention any limitations and relevant
-theory.
-• Include a list of who did what in the project.
-• Aim for no more than 1,000 words plus images. References not included in count.
-Reference in any style but be consistent.
+# Conference poster & Promotional Material:
+Poster:
+![PRINT THIS ONE](https://github.com/user-attachments/assets/a9f5ea07-ff4b-4643-852f-f7d91a814351)
+
+Brochure:
+![Edited Version (2)](https://github.com/user-attachments/assets/da12c36f-aab2-47e9-895d-2c75848187fc)
+![Edited Version](https://github.com/user-attachments/assets/0a207bfd-63df-490e-b815-4e806b2b13e7)
+
+Link to Buddy's Instagram (give us a follow): https://www.instagram.com/buddyofficalparents/
