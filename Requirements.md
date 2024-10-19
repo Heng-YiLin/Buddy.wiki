@@ -16,3 +16,4 @@ We initially focused on parenthood loneliness, but as we progressed, it became c
 
 <img width="1607" alt="Screenshot 2024-09-30 at 12 46 05 pm" src="https://github.com/user-attachments/assets/d880e6c7-5370-44b1-85a2-e103a4114063">
 
+The translation of these can be seen in [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design).
