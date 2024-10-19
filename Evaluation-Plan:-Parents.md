@@ -22,7 +22,7 @@ The evaluation includes one key feature of the Buddy-Up mobile application:
 
 # Scenario 1:
 ## Setting the Scene:
-Imagine you are outside the school, arriving 10 minutes early for school pickup. You see a physical screen and are interested in learning more.
+_Imagine you are outside the school, arriving 10 minutes early for school pickup. You see a physical screen and are interested in learning more._
 ### Task 1: Explore the Physical Screen 
 Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=450-1918&t=hOI6gdHhwEhu7niY-1
 
@@ -50,4 +50,41 @@ Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?
 3. What kind of emotions did the map evoke for you? Could it change the way you see your role in the community?
 4. If you had access to the calendar regularly, what sorts of things would you use it for, and how do you think it might shape your involvement with the school?
 
+# Scenario 2:
+## Setting the Scene:
+_Now it is later in the evening, and you are at home. You have decided to open the Buddy-Up app._
 
+### Task 1: Interacting with the Forum Feature on the Application
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=450-1760&t=hOI6gdHhwEhu7niY-1
+1. Go to the forum page.
+2. Go express your thoughts on the pressure of book week. 
+
+### Possible follow-Up questions 
+1. How do you imagine using the forum to connect with other parents? What kinds of conversations do you see yourself starting or responding to?
+2. What role do you think a forum like this could play in helping parents share their concerns or experiences?
+3. If you were to post regularly, what kind of support do you think you would get, and how might that affect your feelings of connection to the school?
+4. In what ways could this forum become a place for building relationships between parents?
+
+# Scenario 3:
+## Setting the Scene:
+_Three days later, you return to the school and notice the physical screen has been updated with data visualisations discussing Book Week._
+
+### Task 1: Observing the Data Visualisation on the Physical Screen
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=2002-1778&t=hOI6gdHhwEhu7niY-1
+(Make sure to record the time of how long the user takes to complete the response) 
+1. Take a look at the screen, and tell us what you can see. 
+
+### Possible follow-Up questions 
+1. How do you think the word cloud might reflect the school community? What does it tell you about what other parents are thinking or feeling?
+2. How could this word cloud prompt conversations between you and other parents? What topics might it spark?
+3. If you saw this word cloud regularly, how might it change your perspective on your relationship with other parents or the school?
+4. What would you hope to gain from seeing the words and feedback of other parents in this format?
+
+# Possible post-testing Interview Questions
+1. If you continued to use these tools, how do you think your relationship with the school community might evolve?
+2. What kinds of new conversations or connections do you imagine forming as a result of using these tools, either with other parents or school staff?
+3. What do you think the system could reveal about the shared experiences of parents at this school, and how might that affect your own sense of connection?
+4. How do you imagine this system making a difference in your daily life as a parent at this school?
+5. If you were to engage with these tools more regularly, what kind of community building do you think could happen?
+6. How do you think these features (the word cloud, map, forum) could evolve to better reflect or support your needs as a parent?
+7. What aspects of this system do you think would help you feel more engaged with other parents and school events, and how?
