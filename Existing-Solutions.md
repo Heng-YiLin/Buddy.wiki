@@ -22,7 +22,7 @@ Mush allows users to find nearby parents with similar interests and children’s
 
 <img width="513" alt="Screenshot 2024-10-19 at 7 30 18 pm" src="https://github.com/user-attachments/assets/75744188-9819-4baa-b672-f6cd6308e09a">
 
-## ParentCircle
+## ParentCircle (Conceptual solution)
 ParentCircle offers a low-cost solution aimed at encouraging physical interactions among parents in social spaces, thereby helping them build effective support networks. Parents can share announcements, chat, and are encouraged to form lasting, real-world relationships. This highlights the opportunity to design a solution specifically for single parents, addressing their feelings of loneliness and lack of social support. Additionally, the design must facilitate the creation of new friendships to fill the social and personal gaps often felt by single parents(Buchanan & Ess, 2016).
 
 
@@ -40,7 +40,3 @@ Mush. (n.d.). Mush: Find friends for parents near you. Google Play. https://play
 Peanut. (n.d.). Peanut: Connect with other women. Peanut. https://www.peanut-app.io/
 
 ReachOut. (n.d.). ReachOut: Support for mental health. ReachOut. https://reachout.chat/
-
-
-
-
