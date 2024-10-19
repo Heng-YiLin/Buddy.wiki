@@ -44,3 +44,6 @@ The calendar feature is another key aspect of Buddy and supports users viewing, 
 The physical screen located in school pick-upzones includes a word cloud based on trending words within the forum, a cultural diversity map with location pins representing the home countries of individuals within the school community, an event calendar and a QR sign-up code, all of which promote the social computing concept of awareness and connection.
 
 Given that the physical screen’s contents will differ from school to school, it is aligned with the location-specific mobile computing concept. The screens are also context-aware as the content displayed changes based on the time of day (e.g. screens will be blank during break time to avoid interaction from children).
+
+## Process
+<img width="1160" alt="Screenshot 2024-10-19 at 8 47 10 pm" src="https://github.com/user-attachments/assets/6cd56716-52ac-4ba2-a45c-1ce55c14200c">
