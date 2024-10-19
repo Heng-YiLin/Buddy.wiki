@@ -87,3 +87,19 @@ User 1: I think it’s a good idea because it is hard to make connections, and I
 User 1: I think it can because it would give me the opportunity to meet a variety of different people and it would be great if one or two at least would develop into friendships. Especially if our children are friends. 
 * What other features do you think would aid in facilitating connection between parents?
 User 1: profile photos would definitely be important. Other than that I think all the features are great.
+
+
+## Themes and Quotes
+
+_“I find it a bit daunting to send a friend request but I think if someone requested me I would say yes.”_
+
+One user expressed that sending a friend request seemed intimidating, and suggested a support process for facilitating connection.
+
+* _“At first I was concerned about putting my details on the internet… but I’m happy to know that only other school parents will be able to see my profile”_
+
+* Another user indicated hesitance around sharing personal information (such as their name and home country), however, felt reassured that only other parents from their school community could view this information.
+
+### Design Insights and Considerations
+
+* Anxiety around sending friend requests is a topic that was discussed throughout evaluations. Finding a solution that minimises the stress around sending friend requests would be something to explore in future iterations. Perhaps removing the request feature completely and allowing users to chat with anyone in their school community could be an avenue to explore. This may assist in breaking down the barriers that people perceive when making new friendships.
+* The social feature evaluation sessions have reinforced the importance of data privacy and the value that users place on knowing their personal information is protected and can only be viewed within their school community. Providing users with choice and control regarding what happens to their data is vital, and features such as asking users whether they want to share their location reinforce this.
