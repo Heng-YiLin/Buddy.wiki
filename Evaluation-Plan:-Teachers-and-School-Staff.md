@@ -1,4 +1,4 @@
-2 TO BE CONDUCTED
+2 CONDUCTED
 
 ## Purpose of the Evaluation:
 Secondary user groups can provide deep insight into alternative use cases for the application. By conducting a cognitive walkthrough and post-testing session interview, we aim to understand different use cases of Buddy and the way in which teachers and school staff might engage with the platform. By conducting a Cognitive walkthrough and asking interview questions in the post-testing debrief the testing session aims to reveal both positive use cases and use cases that should be potentially avoided. Future iterations of the design will be implemented based on these new insights gained during this evaluation. 
