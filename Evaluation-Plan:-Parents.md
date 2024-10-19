@@ -126,6 +126,6 @@ Parents expressed the potential for the system's data (e.g., feedback from the f
 
 ## Changing perspectives 
 Interestingly, interviewees expressed how their views could evolve through their interactions with the system. By seeing the thoughts and feedback of other parents in the forum and word cloud, they might reassess their own perspectives, especially if they've missed information or initially held a different viewpoint. It really highlights how parents are open to shifting their views based on what they learn from other parents. They see the system as a way to correct gaps in their understanding or adjust their opinions based on the perspective of parents they do not usually or ever interact with.
-Supporting Quotes:
+### Supporting Quotes:
 * "If I have missed out on something, I will get that information, and I'll try looking into it."
 * "It might change my perspective as well if I am having a negative perspective."
