@@ -93,13 +93,13 @@ User 1: profile photos would definitely be important. Other than that I think al
 
 #### Anxiety regarding friend requests
 
-**_“I find it a bit daunting to send a friend request but I think if someone requested me I would say yes.”_**
+> “I find it a bit daunting to send a friend request but I think if someone requested me I would say yes.”
 
 One user expressed that sending a friend request seemed intimidating, and suggested a support process for facilitating connection.
 
 #### Data privacy
 
-**_“At first I was concerned about putting my details on the internet… but I’m happy to know that only other school parents will be able to see my profile”_**
+> “At first I was concerned about putting my details on the internet… but I’m happy to know that only other school parents will be able to see my profile”
 
 Another user indicated hesitance around sharing personal information (such as their name and home country), however, felt reassured that only other parents from their school community could view this information.
 
