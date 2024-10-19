@@ -24,7 +24,7 @@ The evaluation includes one key feature of the Buddy-Up mobile application:
 ## Setting the Scene:
 Imagine you are outside the school, arriving 10 minutes early for school pickup. You see a physical screen and are interested in learning more.
 ### Task 1: Explore the Physical Screen 
-Click this: https://www.figma.com/proto/LjDEqUzuitm3JDmmtUc1q2/DECO-3500?node-id=450-1918&node-type=frame&t=7z42DWjw5fVog7bJ-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=450%3A1918&show-proto-sidebar=1
+Click this: https://www.figma.com/proto/7nGfmDmEqbXIRYQ2eCurrn/DECO-3500-(Copy)?node-id=450-1918&node-type=frame&t=ocHo1L0ziNWJt8mw-1&scaling=scale-down&content-scaling=fixed&page-id=81%3A481&starting-point-node-id=450%3A1918&share=1&show-proto-sidebar=1
 
 1. Please locate the interactive map screen.
 1. Please locate the calendar screen.
