@@ -67,7 +67,7 @@ User 1:  It’s good to see people from the same cultural background but I am al
 ### Post-Testing Interview Questions
 
 
-**Initial Exploratory Questions: **
+**Initial Exploratory Questions:**
 
 * How do you currently (if at all) connect with parents in your school community?
 User 1: I am not very connected at all, I say hello to some people I recognise but I’m not very confident in approaching people I don’t know. 
