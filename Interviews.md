@@ -582,7 +582,7 @@ This interview provided valuable insight into their experiences of immigrating t
 
 ## Themes and quotes
 
-### Transcript 
+### Transcript (done in person that's why there is no disgustingly between when the interviewer and interviewee are speaking)
 1
 00:00:00.750 --> 00:00:02.230
 Nisha Vashist: Alright recording. Okay.
@@ -952,6 +952,3 @@ My advice would be to make an effort to build a support network as early as poss
 Yes, there have been some changes. For instance, my wife has taken on a larger role in managing the day-to-day activities and settling the children into their new environment. The children are adapting to a different schooling system and social environment, which has required a lot of flexibility and support from both of us. But also my kids are much more independent and i began to play much passive role in the family.
 
 **Interviewer: Thank you so much for sharing your experiences.**
-
-
-
