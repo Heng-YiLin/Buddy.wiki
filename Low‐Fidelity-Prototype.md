@@ -118,10 +118,22 @@
         - Logout button.
 
 # Physical Screens
-1. homescreen - qr code linking to app store page.
-2. wordcloud - wordcloud with real update from database from forums highlighting popular words.
-3. map page - pins indicating other buddy users origins and numbers of users in that city.
-4. calendar - potential combination of monthly view and weekly view.
-5. event page - further detail information of the selected event page.
-<img width="1616" alt="Xnapper-2024-10-18-19 17 42" src="https://github.com/user-attachments/assets/8a1da7eb-5019-4b37-a174-3e8bfcc4b082">
+
+1. ## Homescreen 
+ - *Components*:
+        - Qr code linking to app store page.
+2. ## Wordcloud 
+ - *Components*:
+        - Wordcloud with real update from database from forums highlighting popular words.
+3. ## Map page
+ - *Components*:
+        - pins indicating other Buddy users' origins and numbers of users in that city.
+4. ## Calendar
+ - *Components*:
+        - Combination of monthly view and weekly view of events happening in the school or added by other parents from the Buddy app. 
+5. ## Event page
+ - *Components*:
+        - Further detail information of the selected event page.
+
+<img width="1004" alt="Screenshot 2024-10-19 at 7 21 26 pm" src="https://github.com/user-attachments/assets/a536f228-af4a-4465-93cf-54fc20be62e8">
 
