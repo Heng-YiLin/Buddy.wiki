@@ -34,10 +34,10 @@
 ### 5.2 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
 ### 5.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
 
-## 6. Evaluation Plans
-### 6.1 [Parent Evaluation Plan](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Parents)
-### 6.2 [Social Feature Evaluation Plan](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Social-Features)
-### 6.3 [Teacher and School Staff Evaluation Plan](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Teachers-and-School-Staff)
+## 6. Evaluation 
+### 6.1 [Parent Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Parents)
+### 6.2 [Social Feature Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Social-Features)
+### 6.3 [Teacher and School Staff Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Teachers-and-School-Staff)
 
 ## 7. Stand-Ups
 ### 7.1 [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
