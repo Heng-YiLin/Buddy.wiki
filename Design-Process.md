@@ -46,4 +46,4 @@ The physical screen located in school pick-upzones includes a word cloud based o
 Given that the physical screen’s contents will differ from school to school, it is aligned with the location-specific mobile computing concept. The screens are also context-aware as the content displayed changes based on the time of day (e.g. screens will be blank during break time to avoid interaction from children).
 
 ## Process
-<img width="1160" alt="Screenshot 2024-10-19 at 8 47 10 pm" src="https://github.com/user-attachments/assets/6cd56716-52ac-4ba2-a45c-1ce55c14200c">
+<img width="1248" alt="Screenshot 2024-10-20 at 10 05 48 am" src="https://github.com/user-attachments/assets/f739600d-7160-479c-9e53-4b973fd3b123">
