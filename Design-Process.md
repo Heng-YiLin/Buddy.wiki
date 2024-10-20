@@ -5,7 +5,7 @@
 4. [Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#process)
 5. [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#contribution)
 
-# Conference poster & Promotional Material:
+# Conference Poster & Promotional Material:
 ## Poster:
 ![PRINT THIS ONE](https://github.com/user-attachments/assets/a9f5ea07-ff4b-4643-852f-f7d91a814351)
 
