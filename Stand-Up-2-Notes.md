@@ -1,5 +1,15 @@
+## Progress to Date
+* Interviews conducted 
+* Research regarding applicable technologies 
+* Observations conducted 
+* User stories written 
+* Initial requirements
+* Initial mockups
+* Initial Figma designs 
+
+
+## Post-Stand Up Discussion
 * Make sure sections are integrated 
-### Further Testing - discussion with Ben
 * Ideally you have access to parents and teachers, not going to be able to put it into a classroom but you will be able to run hypotheticals. 
 * Book week is a good scenario 
 * Have a few different events, e.g. sports carnivals, term 4 starting, book week etc. they serve as context so that people have a recent experience to relate to. 
