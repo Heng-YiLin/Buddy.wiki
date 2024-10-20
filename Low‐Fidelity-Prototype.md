@@ -6,7 +6,7 @@
         - Upon launching the app, users see the logo with a welcoming tagline - Connecting Communities, Bridging Cultures.
 2. ## Onboarding Screens
     - *Components*:
-        - Illustrations or images explaining app features (Buddy-Up, Calendar, Forum).
+        - Illustrations or images explaining app features (Buddy, Calendar, Forum).
         - Brief descriptions.
         - "Next" and "Skip" buttons.
         - Series of screens introducing app features to new users _(at the end if we want)._
@@ -31,15 +31,15 @@
         - "Complete Registration" button.
 6. ## Home Screen
     - *Components*:
-        - Bottom navigation bar with icons for Home, Buddy-Up, Calendar, Forum, Profile 
+        - Bottom navigation bar with icons for Home, Buddy, Calendar, Forum, Profile 
         - Dashboard-like layout; main features are prominently displayed with quick links (upcoming events and buddy updates) 
         - If the user does not have location services, have a banner prompting to include it. 
 ![image](https://github.com/user-attachments/assets/264939e6-e978-45b8-9cbc-50dec4ed5fe0)
-7. ## Buddy-Up System Screens
+7. ## Buddy System Screens
     - ### Buddy Match Overview Screen
         - *Components*:
             - List of suggested buddies with profile pictures and names.
-            - List of current requests to 'buddy-up'.
+            - List of current requests to 'buddy'.
             - List of current buddies.
             - Users can scroll through potential buddies by looking at the categories of the same cultural background and the same interest
             - If the user has location services on, then a category of nearby buddy will be included. The user will be prompted to turn it on if they do not have it on to expand their reach. 
@@ -50,7 +50,7 @@
     - ### Buddy Profile Screen
         - *Components*:
             - Detailed profile with photo, cultural background, interests, and languages.
-            - "Request" button (If the user has no 'buddy-up' with the user yet.
+            - "Request" button (If the user has no 'buddy' with the user yet.
             - "Remove buddy" and "Send Message" button (If the user is currently a buddy with that user)
 ![image](https://github.com/user-attachments/assets/eb49974e-c94c-4e63-9233-e1bdf56f608b)
     - ### Messaging Screen
