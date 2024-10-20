@@ -15,6 +15,8 @@ Table of Contents
 
 ## Link to Buddy's Instagram (give us a follow)
 https://www.instagram.com/buddyofficalparents/
+<img width="312" alt="image" src="https://github.com/user-attachments/assets/f24c38c2-bc66-4ee2-b000-b4b2999a49c6">
+
 
 # Prototype
 Please refer to the [README](https://github.com/Heng-YiLin/DECO3500?tab=readme-ov-file#buddy) on how to access the prototype created, and instructions for how to deploy and use it,
