@@ -36,14 +36,17 @@ _**How can we create local support systems that combine technology and in-person
 ***
 
 ## What is Buddy?
-Buddy has been designed to alleviate feelings of loneliness in immigrant parents and leverages school communities to facilitate connection. Buddy is a mobile app in combination with a physical screen kiosk located at school pick-up points, which are a unique touch point and allow Buddy to utilise a physical space in which parents gather.
+Immigrant parents experience higher levels of loneliness and face [challenges](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood) like social isolation driven by cultural differences, language barriers, and a lack of local support networks. Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions) do not have systems in place to bridge this gap, leaving them disconnected from their new community. Which raised the question: 
+
+> How can we create local support systems that combine technology and in-person support to help immigrant parents feel more integrated and reduce their isolation?
+
 
 ### Mobile Application Aspect 
-The mobile application includes a range of features such as the key buddy-up feature which facilitates connection between users of the application. This feature incorporates the social computing concepts of collaboration and interaction which are essential elements of Buddy’s purpose. The mobile application also incorporates a forum feature and events feature, both of which promote conversation and further connection and awareness.
+Buddy has been designed as a technological probe-type prototype to investigate the above-mentioned question. Buddy is a mobile app in combination with a physical screen kiosk located at school pick-up points, which are a unique touch point and allow Buddy to utilise a physical space in which parents gather.
 
 
 ### Physical Screen Aspect
-The physical screen includes a word cloud based on trending words within the forum, a cultural diversity map, an event calendar and a QR sign-up code, all of which promote the social computing concept of awareness and connection.
+The physical screen includes a word cloud based on trending words within the forum, a cultural diversity map, an event calendar and a QR sign-up code, all promoting the social computing concept of awareness and connection.
 
 Given that the physical screen’s contents will differ from school to school, it is aligned with the location-specific mobile computing concept. The screens are also context-aware as the content displayed changes based on the time of day (e.g. screens will be blank during break time to avoid interaction from children).
 
