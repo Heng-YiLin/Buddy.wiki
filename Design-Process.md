@@ -5,11 +5,11 @@
 4. [Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#process)
 5. [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#contribution)
 
-# Conference Poster & Promotional Material:
+# Conference Poster & Promotional Material
 ## Poster:
 ![PRINT THIS ONE](https://github.com/user-attachments/assets/a9f5ea07-ff4b-4643-852f-f7d91a814351)
 
-## Brochure:
+## Brochure
 ![Edited Version](https://github.com/user-attachments/assets/0a207bfd-63df-490e-b815-4e806b2b13e7)
 ![Edited Version](https://github.com/user-attachments/assets/86bdc358-4b48-4580-9206-eeddf8897584)
 
@@ -22,7 +22,7 @@ https://www.instagram.com/buddyofficalparents/
 Please refer to the [README](https://github.com/Heng-YiLin/DECO3500?tab=readme-ov-file#buddy) on how to access the prototype created, and instructions for how to deploy and use it,
 
 # Summary
-## Problem space:
+## Problem Space:
 Immigrant parents experience higher levels of loneliness and face [challenges (2.1)](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood) like social isolation driven by cultural differences, language barriers, and a lack of local support networks. Many schools, communities and [existing technological solutions (2.2)](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions) do not have systems in place to bridge this gap, leaving them disconnected from their new community. This raised the question:
 
 
@@ -116,7 +116,7 @@ Based on the design, we were able to build a functional prototype based on the d
 * [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
 * [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
 
-### Evaluation
+### Evaluation:
 Buddy has allowed us to explore and understand this unique solution in context. Evaluations were undertaken to gain deeper insight into how stakeholders interact with local support systems and how the Buddy prototype might further facilitate this. Key themes and feedback from immigrant parents include an emphasis on [data privacy and feelings of anxiety regarding sending friend requests (6.2)](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Social-Features), as well as positive feedback regarding Buddy's [convenience and community focus  (6.1)](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Parents). [Evaluation sessions with teachers (6.3)](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Teachers-and-School-Staff) highlighted Prep - Grade Two parents as potential primary users of the physical screen. They also expressed feedback that Buddy is positioned to improve parent engagement and thereby the overall school community. The next phase of the design process should explore an adaptation of the physical screen to better meet the needs of parents based on the year level of their children. 
 * [Parent Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Parents)
 * [Social Feature Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Social-Features)
