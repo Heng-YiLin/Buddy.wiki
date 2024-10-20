@@ -64,10 +64,9 @@ This review uncovered relevant themes such as social isolation, mental health st
 
 ### Initial & Refined Requirements:
 The initial solution focused on inclusivity, digital literacy, and leveraging community resources to build meaningful connections for caregivers. However, this approach targeted the broader challenge of parenthood loneliness, a problem common in our existing solution research and literature review above. We refined the focus to immigrant parents, a sub-group in parenthood that is at higher risk of loneliness and social isolation.
-* Initial:
  <img width="708" alt="Screenshot 2024-10-20 at 9 47 48 pm" src="https://github.com/user-attachments/assets/6b60025d-05ee-4237-8b5b-bde993189541">
 
-* Refined: [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
+* [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
 
 ### Field & Desk Research:
 We conducted interviews with immigrant parents and their children to investigate their challenges. While these findings were specific to this subgroup, the broader challenges identified in our earlier research remained relevant.
