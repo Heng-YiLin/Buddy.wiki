@@ -25,8 +25,8 @@ Please refer to the [README](https://github.com/Heng-YiLin/DECO3500?tab=readme-o
 # Summary
 ## Problem space:
 Immigrant parents experience higher levels of loneliness and face challenges like social isolation, driven by cultural differences, language barriers, and a lack of local support networks.
-Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)do not have systems in place to bridge this gap, leaving immigrant parents disconnected from both their children’s education and local resources that other parents receive.
-This raised the question: how can we create local support systems that combine technology and in-person support to help immigrant parents feel more integrated and reduce their isolation?
+Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions) do not have systems in place to bridge this gap, leaving immigrant parents disconnected from both their children’s education and local resources that other parents receive.
+
 
 ***
 
