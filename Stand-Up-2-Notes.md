@@ -1,4 +1,4 @@
-## Progress to Date
+## Sprint Progress
 * Interviews conducted 
 * Research regarding applicable technologies 
 * Field observations conducted 
