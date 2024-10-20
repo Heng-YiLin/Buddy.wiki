@@ -10,8 +10,8 @@ Table of Contents
 ![PRINT THIS ONE](https://github.com/user-attachments/assets/a9f5ea07-ff4b-4643-852f-f7d91a814351)
 
 ## Brochure:
-![Edited Version](https://github.com/user-attachments/assets/86bdc358-4b48-4580-9206-eeddf8897584)
 ![Edited Version](https://github.com/user-attachments/assets/0a207bfd-63df-490e-b815-4e806b2b13e7)
+![Edited Version](https://github.com/user-attachments/assets/86bdc358-4b48-4580-9206-eeddf8897584)
 
 ## Link to Buddy's Instagram (give us a follow)
 https://www.instagram.com/buddyofficalparents/
