@@ -17,6 +17,12 @@
 * Consider what form the physical aspect of the prototype can be taken.
 * How do you plan your prototype to look like
 * Make sure only to conduct observation if you are actually allowed to be there i.e. have siblings in school right now.
+* System requirements - not technical, but what the user needs to get out of the product
+* Non-functional prototypes could be screens, sketches, storyboards 
+* The physical aspect can be classified as a requirement 
+* The prototype could be a few different ideas  
+* What is the location framework the team is using? 
+* The social aspects are clear, but the mobile features are a bit unclear right now. 
 
 ## Next Steps
 * Conduct research regarding applicable technologies
