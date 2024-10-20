@@ -50,3 +50,7 @@ Given that the physical screen’s contents will differ from school to school, i
 
 ## Process
 <img width="1248" alt="Screenshot 2024-10-20 at 10 05 48 am" src="https://github.com/user-attachments/assets/f739600d-7160-479c-9e53-4b973fd3b123">
+
+## Evaluation
+Buddy has served as a technological probe designed to explore and understand this unique solution in context. Evaluations were undertaken, to gain deeper insight into how stakeholders interact with local support systems and how the Buddy prototype might further facilitate this. Key themes and feedback from immigrant parents including an emphasis on [data privacy and feelings of anxiety regarding sending friend requests](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Social-Features), as well as positive feedback regarding the convenience and community focus (link to parents evaluation) of Buddy. Evaluation sessions with teachers and school staff (link to teacher evaluation) highlighted Prep-Grade 2 parents being primary users of the physical screen and expressed feedback regarding the positive impact of parent engagement on school communities and Buddy’s facilitation of this. Future iterations of the Buddy would prioritise these insights to facilitate an optimal user experience. 
+
