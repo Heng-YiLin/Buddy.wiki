@@ -24,9 +24,9 @@ Please refer to the [README](https://github.com/Heng-YiLin/DECO3500?tab=readme-o
 
 # Summary
 ## Problem space:
-Loneliness is a phenomenon that is likely felt by everyone at some point in their lives, however, research suggests that immigrant parents are more prone to feel lonely and face challenges like social isolation, driven by cultural differences, language barriers, and a lack of local support networks.
-
-These obstacles make it hard for immigrant parents to integrate into their new communities and can lead to adverse mental health outcomes and have the potential for negative repercussions on children and other family members as well. Many schools, communities and existing technological solutions do not have systems in place to bridge this gap, leaving immigrant parents disconnected from both their children’s education and local resources that other parents receive.
+Immigrant parents experience higher levels of loneliness and face challenges like social isolation, driven by cultural differences, language barriers, and a lack of local support networks.
+Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)do not have systems in place to bridge this gap, leaving immigrant parents disconnected from both their children’s education and local resources that other parents receive.
+This raised the question: how can we create local support systems that combine technology and in-person support to help immigrant parents feel more integrated and reduce their isolation?
 
 ***
 
