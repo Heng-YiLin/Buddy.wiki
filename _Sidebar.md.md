@@ -31,8 +31,7 @@
 
 ## 5. Interactive Prototype
 ### 5.1 [Interactive Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Interactive-Prototype)
-### 5.1 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
-### 5.2 [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Contribution)
+### 5.2 [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
 ### 5.3 [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
 
 ## 6. Stand-Ups
