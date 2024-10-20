@@ -3,7 +3,7 @@ Table of Contents
 2. [Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#prototype) 
 3. [Summary](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#summary)
 4. Process
-5. Contribution
+5. [Contribution](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#contribution)
 
 # Conference poster & Promotional Material:
 ## Poster:
@@ -56,12 +56,12 @@ Buddy has allowed us to explore and understand this unique solution in context. 
 The team was split into pairs of design and build whilst collaborating throughout. All tasks mentioned included documentation. 
 
 ### Prototype Design: Nisha (Project)  & Lonni (Design) 
-User research and evaluations
-Low and High-fidelity designs 
-System requirements
+* User research and evaluations
+* Low and High-fidelity designs 
+* System requirements
 
 ### Prototype build: Anthony (Research) & Henry (Code)  
-Literature and user research
-Conceptual model 
-Interactive prototype
+* Literature and user research
+* Conceptual model 
+* Interactive prototype
 
