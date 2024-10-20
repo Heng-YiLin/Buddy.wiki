@@ -24,7 +24,7 @@ Underlying Issue: Chen’s limited English proficiency prevents him from engagin
 
 Deeper Insight: As a recent immigrant, Chen is not only adjusting to a new language but also to the cultural nuances of social interactions in Australia. His feeling of isolation is furthered as he see bonds formed between other parents, reminding him of his old community back in China  and how much he longs for a sense of belonging in Australia .
 
-Scene 2: Discovering the Buddy Up App
+Scene 2: Discovering the Buddy App
 Action: Chen, at home after dinner, browses on his phone and stumbles across an app called "Buddy" which matches parents in similar situations. After some hesitation, he downloads it.
 
 Contextual Details: Chen and his partner feels a wave of loneliness, realising they hasn’t made any friends in Australia yet. The app promises to connect him with other immigrant parents, offering a potential solution.
@@ -81,7 +81,7 @@ Underlying Issue: Carol longs for friendships that have cultural diversity, and 
 
 Deeper Insight: Carol sees diversity as essential for her child’s growth and empathy in Australia. Her isolation it's tied to her desire to raise a child who understands and respects the world’s many cultures.
 
-Scene 2: Discovering the Buddy Up System
+Scene 2: Discovering the Buddy System
 Action: During a brief break at work, Carol scrolls through her phone and finds the Buddy app. Curious about its potential, she downloads it and begins exploring its features.
 
 Contextual Details: Sitting in her hospital office, Carol reads how the app helps connect parents across communities and schools, promoting cultural diversity. She feels hopeful, thinking about how this could be the opportunity she’s been searching for to expose her child to diverse experiences.
@@ -141,8 +141,8 @@ Underlying Issue: Ali has been focused on his work and hasn’t prioritised soci
 
 Deeper Insight: Ali realises that there is a need for his children to have a sense of belonging that goes beyond their cultural identity. He begins to see that by engaging with other communities, his children can grow into more understanding and empathetic individuals.
 
-Scene 2: Discovering the Buddy Up App
-Action: After his children’s encouragement, Ali downloads the Buddy Up app and starts exploring the platform. He quickly sees that it’s designed to connect families across different cultural backgrounds.
+Scene 2: Discovering the Buddy App
+Action: After his children’s encouragement, Ali downloads the Buddy app and starts exploring the platform. He quickly sees that it’s designed to connect families across different cultural backgrounds.
 
 Contextual Details: Ali is sitting in his home office, scrolling through the app while his children excitedly peek over his shoulder. He sees profiles of other parents looking to connect, and the app suggests several cultural events in nearby communities.
 
@@ -169,7 +169,7 @@ Underlying Issue: While the event is enjoyable, Ali wonders if these connections
 Deeper Insight: For the first time, Ali feels like he’s part of a larger community, and his children seem more at ease in this environment. The cultural exchange has a positive impact on both Ali and his family, giving them a sense of belonging beyond their immediate cultural circle.
 
 Scene 5: Strengthening Family and Community Connections
-Action: Over the next few months, Ali and his children continue attending cultural events with Raj’s family and others they meet through Buddy Up. The kids eagerly share their experiences with classmates, and Ali forms stronger ties with the local community.
+Action: Over the next few months, Ali and his children continue attending cultural events with Raj’s family and others they meet through Buddy. The kids eagerly share their experiences with classmates, and Ali forms stronger ties with the local community.
 
 Contextual Details: They participate in community potlucks, attend language exchange workshops, and visit various cultural festivals around the city. Ali notices that his children are becoming more confident and open-minded, and he feels more connected to the people in his neighbourhood.
 
