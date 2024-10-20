@@ -46,7 +46,13 @@ Given that the physical screen’s contents will differ from school to school, i
 
 
 ## Process
+The image below is a timeline of the team's process. 
 <img width="1248" alt="Screenshot 2024-10-20 at 10 05 48 am" src="https://github.com/user-attachments/assets/f739600d-7160-479c-9e53-4b973fd3b123">
+
+### Problem Identification:
+A pair investigation focused on understanding the loneliness experienced by parents. Initial desk research helped identify how this isolation affects not only parents' mental health but also their children. This insight provided the foundation for the design opportunity –the need for solutions that help create connections and reduce isolation.
+* 
+
 
 ## Evaluation
 Evaluation of Prototype: 
