@@ -51,8 +51,42 @@ The image below is a timeline of the team's process.
 
 ### Problem Identification:
 A pair investigation focused on understanding the loneliness experienced by parents. Initial desk research helped identify how this isolation affects not only parents' mental health but also their children. This insight provided the foundation for the design opportunity –the need for solutions that help create connections and reduce isolation.
-* 
 
+<img width="708" alt="Screenshot 2024-10-20 at 9 48 50 pm" src="https://github.com/user-attachments/assets/72a15c99-3b6c-4da3-881f-f18ab7fef90a">
+
+
+### Literature Review:
+Building on the identified problem, we conducted a review to explore the broader landscape of parenthood loneliness.
+* https://drive.google.com/file/d/102HGwQVfzWSCAuU-erUmvEEI8oLCF1oA/view?usp=sharing
+
+### Synthesis of Findings:
+This review uncovered relevant themes such as social isolation, mental health struggles, and challenges in building support networks. It also highlighted the effectiveness of hybrid interventions that combine digital and in-person solutions, which informed the direction of the base of the solution.
+* https://drive.google.com/file/d/102HGwQVfzWSCAuU-erUmvEEI8oLCF1oA/view?usp=sharing
+
+### Initial Requirements:
+The initial solution focused on inclusivity, digital literacy, and leveraging community resources to build meaningful connections for caregivers. However, this approach targeted the broader challenge of parenthood loneliness, a problem common in our existing solution research and literature review above. We refined the focus to immigrant parents, a sub-group in parenthood that is at higher risk of loneliness and social isolation.
+* Initial:
+ <img width="708" alt="Screenshot 2024-10-20 at 9 47 48 pm" src="https://github.com/user-attachments/assets/6b60025d-05ee-4237-8b5b-bde993189541">
+*  [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
+
+### Field & Desk Research:
+We conducted interviews with immigrant parents and their children to investigate their challenges. While these findings were specific to this subgroup, the broader challenges identified in our earlier research remained relevant.
+* [Literature Reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
+* [Existing Solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)
+* [Interview Insights](https://github.com/Heng-YiLin/DECO3500/wiki/Congregated-Insights-from-Interviews)
+* [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Interviews)
+* [Immigrant Parent Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Immigrant-Parent-Protocol)
+* [Immigrant Child Protocol](https://github.com/Heng-YiLin/DECO3500/wiki/Interview-Child-Protocol)
+
+### Technology Research:
+Given the limitations of field trials in schools, we conducted technology research. This led us to prioritise low-tech, easy-to-use solutions for parents with limited access to devices and the internet. We also identified the need for real-time and asynchronous communication options to support busy immigrant parents.
+* [Technology Research](https://github.com/Heng-YiLin/DECO3500/wiki/Technology-Research)
+
+### Initial Conceptual Model:
+Using an affinity diagram to organise our findings, we could translate the categories from it to an early conceptual model that integrated physical and mobile components. This model allowed us to explore how parents might interact with the system to address their loneliness.
+* [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
+* [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
+* [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
 
 ## Evaluation
 Evaluation of Prototype: 
