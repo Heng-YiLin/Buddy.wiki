@@ -1,8 +1,8 @@
 ## Progress to Date
 * Interviews conducted 
 * Research regarding applicable technologies 
-* Observations conducted 
-* User stories written 
+* Field observations conducted 
+* User scenarios written 
 * Initial requirements
 * Initial mockups
 * Initial Figma designs 
