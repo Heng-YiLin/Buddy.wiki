@@ -24,25 +24,19 @@ Please refer to the [README](https://github.com/Heng-YiLin/DECO3500?tab=readme-o
 
 # Summary
 ## Problem space:
-Immigrant parents experience higher levels of loneliness and face [challenges](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood) like social isolation, driven by cultural differences, language barriers, and a lack of local support networks.
-Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions) do not have systems in place to bridge this gap, leaving immigrant parents disconnected from both their children’s education and local resources that other parents receive.
+Immigrant parents experience higher levels of loneliness and face [challenges](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood) like social isolation driven by cultural differences, language barriers, and a lack of local support networks. Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions) do not have systems in place to bridge this gap, leaving them disconnected from their new community. This raised the question:
 
 
 ***
-
-This raised the question
-_**How can we create local support systems that combine technology and in-person support to help immigrant parents feel more integrated and reduce their isolation?**_
-
+How can we create local support systems that combine technology and in-person support to help immigrant parents feel more integrated and reduce their isolation?
 ***
 
 ## What is Buddy?
-Immigrant parents experience higher levels of loneliness and face [challenges](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood) like social isolation driven by cultural differences, language barriers, and a lack of local support networks. Many schools, communities and [existing technological solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions) do not have systems in place to bridge this gap, leaving them disconnected from their new community. Which raised the question: 
-
-> How can we create local support systems that combine technology and in-person support to help immigrant parents feel more integrated and reduce their isolation?
+Buddy has been designed as a technological probe-type prototype to investigate the above-mentioned question. Buddy is a mobile app in combination with a physical screen kiosk located at school pick-up points, which are a unique touch point and allow Buddy to utilise a physical space in which parents gather.
 
 
 ### Mobile Application Aspect 
-Buddy has been designed as a technological probe-type prototype to investigate the above-mentioned question. Buddy is a mobile app in combination with a physical screen kiosk located at school pick-up points, which are a unique touch point and allow Buddy to utilise a physical space in which parents gather.
+The mobile application includes the key buddy-up feature which facilitates connection between users of the application. This feature incorporates the social computing concepts of collaboration and interaction, which are essential to Buddy’s purpose. The mobile application also incorporates a forum feature and events feature, both of which promote conversation and further connection and awareness.
 
 
 ### Physical Screen Aspect
