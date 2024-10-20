@@ -80,8 +80,9 @@ View this: https://www.figma.com/proto/LjDEqUzuitm3JDmmtUc1q2/DECO-3500?node-id=
 #### Anxiety regarding friend requests
 
 > “I find it a bit daunting to send a friend request but I think if someone requested me I would say yes.”
+> "Sending a friend request is a bit daunting but not as daunting as going up to someone in person."
 
-One user expressed that sending a friend request seemed intimidating, and suggested a support process for facilitating connection.
+Users expressed that sending a friend request seemed intimidating, and suggested a support process for facilitating connection. Whilst this may be daunting, for many users it is preferrable over approaching someone in-person.
 
 #### Data privacy
 
