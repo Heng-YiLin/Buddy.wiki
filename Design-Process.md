@@ -57,16 +57,17 @@ A pair investigation focused on understanding the loneliness experienced by pare
 
 ### Literature Review:
 Building on the identified problem, we conducted a review to explore the broader landscape of parenthood loneliness.
-* https://drive.google.com/file/d/102HGwQVfzWSCAuU-erUmvEEI8oLCF1oA/view?usp=sharing
+* [Design Implications and Opportunities Report](https://drive.google.com/file/d/102HGwQVfzWSCAuU-erUmvEEI8oLCF1oA/view?usp=sharing)
 
 ### Synthesis of Findings:
 This review uncovered relevant themes such as social isolation, mental health struggles, and challenges in building support networks. It also highlighted the effectiveness of hybrid interventions that combine digital and in-person solutions, which informed the direction of the base of the solution.
-* https://drive.google.com/file/d/102HGwQVfzWSCAuU-erUmvEEI8oLCF1oA/view?usp=sharing
+* [Design Implications and Opportunities Report](https://drive.google.com/file/d/102HGwQVfzWSCAuU-erUmvEEI8oLCF1oA/view?usp=sharing)
 
 ### Initial Requirements:
 The initial solution focused on inclusivity, digital literacy, and leveraging community resources to build meaningful connections for caregivers. However, this approach targeted the broader challenge of parenthood loneliness, a problem common in our existing solution research and literature review above. We refined the focus to immigrant parents, a sub-group in parenthood that is at higher risk of loneliness and social isolation.
 * Initial:
  <img width="708" alt="Screenshot 2024-10-20 at 9 47 48 pm" src="https://github.com/user-attachments/assets/6b60025d-05ee-4237-8b5b-bde993189541">
+
 *  [Requirement Discovery](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
 
 ### Field & Desk Research:
@@ -88,9 +89,41 @@ Using an affinity diagram to organise our findings, we could translate the categ
 * [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
 * [Initial Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
 
+### User Scenarios:
+We created user scenarios based on the initial conceptual model to illustrate how parents would engage with the Buddy system. These scenarios based on observations helped us identify challenges in parents' daily routines and refine the system's features accordingly.
+* [Field Observations](https://github.com/Heng-YiLin/DECO3500/wiki/Field-Observations)
+* [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
+
+### Research on Engagement Models:
+We explored engagement models, which informed our decision to place the physical screen in high-traffic school pick-up zones, while the mobile app supports home-based interactions.
+* [Location Justification](https://github.com/Heng-YiLin/DECO3500/wiki/Location-Justification)
+
+### Refined Conceptual Model:
+We further refined the conceptual model, adding functional and non-functional requirements. This gave us a clearer vision of how the prototype would address users' needs.
+* [Social and Mobile Justification](https://github.com/Heng-YiLin/DECO3500/wiki/Social-and-Mobile-Justification)
+* [Refined Conceptual Model Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
+
+### Interaction Workflow:
+An interaction workflow was developed to visualise the user flow through the prototype, helping us map out the system's functionality.
+* [Interaction Workflow Diagram](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
+
+### Low & High-Fidelity Designs:
+We developed system requirements from the interaction workflow and the functional and non-functional requirements to guide the low-fidelity designs. These low-fidelity wireframes were then transformed into high-fidelity designs in Figma, laying the groundwork for building a functional prototype.
+* [Low-Fidelity Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
+* [High-Fidelity Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/High%E2%80%90fidelity-Prototype)
+
+### Prototype Build:
+Based on the design, we were able to build a functional prototype based on the design process conducted so far, which could be used in the evaluation.
+* [Interactive Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Interactive-Prototype)
+* [Installation](https://github.com/Heng-YiLin/DECO3500/wiki/Installation) 
+* [Changelog](https://github.com/Heng-YiLin/DECO3500/wiki/Changelog)
+
 ## Evaluation
 Evaluation of Prototype: 
 Buddy has allowed us to explore and understand this unique solution in context. Evaluations were undertaken to gain deeper insight into how stakeholders interact with local support systems and how the Buddy prototype might further facilitate this. Key themes and feedback from immigrant parents include an emphasis on [data privacy and feelings of anxiety regarding sending friend requests (6.2)](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Social-Features), as well as positive feedback regarding Buddy's [convenience and community focus  (6.1)](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Parents). [Evaluation sessions with teachers (6.3)](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Plan:-Teachers-and-School-Staff) highlighted Prep - Grade Two parents as potential primary users of the physical screen. They also expressed feedback that Buddy is positioned to improve parent engagement and thereby the overall school community. The next phase of the design process should explore an adaptation of the physical screen to better meet the needs of parents based on the year level of their children. 
+* [Parent Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Evaluation-Parents)
+* [Social Feature Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Social-Features)
+* [Teacher and School Staff Evaluation](https://github.com/Heng-YiLin/DECO3500/wiki/Teachers-and-School-Staff)
 
 ## Contribution: 
 The team was split into pairs of design and build whilst collaborating throughout. All tasks mentioned included documentation. 
@@ -104,4 +137,3 @@ The team was split into pairs of design and build whilst collaborating throughou
 * Literature and user research
 * Conceptual model 
 * Interactive prototype
-
