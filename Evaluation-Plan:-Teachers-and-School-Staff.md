@@ -41,31 +41,24 @@ View this: https://www.figma.com/proto/LjDEqUzuitm3JDmmtUc1q2/DECO-3500?node-id=
 
 
 ### Post-Guided walk-through questions: 
-* What are your thoughts on the physical screen at the pickup zone? User 1: It depends on the school. Particularly in the younger year levels, e.g. a screen at the prep entrance it would work really well because parents come to the gate to pick up their kids (and possibly up to grade 2 you get a lot of parents who come to the door). Middle to upper primary parents wouldn't get out of the car as much so it wouldn't work as well. It would be most successful if everyone just accessed it via their phones, as i don't think the interface would get used that often. In the past, it would have been more successful because people weren't on their phones as much. It would probably take a fair bit of maintenance as well which the teacher would not realistically have time to do. 
-
-* How can you imagine parents would interact with the physical screen at your school? See above. 
+* What are your thoughts on the physical screen at the pickup zone? 
+* How can you imagine parents would interact with the physical screen at your school?
 
 
 
 ### Post-Testing Interview Questions
 
-**Initial Exploratory Questions:**
-* What technological channels, or alternate methods, do you use to communicate with parents and foster parent engagement? User 1: We have a class website that all parents in the class access and we post news, requests and events on that website. Parents have a login code so only they can access that. We have class representatives who are parents and they sometimes organise social events or they ask for volunteers for fetes and events etc. So for Buddy-Up, a class parents representative would be a good person to engage with Buddy-Up and get people signed up. As teachers in schools, we are not allowed to give parent details and phone numbers to other parents so it's up to the parents to organise and connect. 
-* How involved do you feel parents are at your school in general? User 1: I think they're quite involved. It depends on the year level though. Particularly for those year levels that aren't as involved, Buddy-Up would be good. 
-* What strategies do you use to boost parent engagement? User 1: The Buddy rep could come and talk to the school at the beginning of the year to encourage parents to use it. Or the school can include it in an information email. 
+**Initial Exploratory Question:**
+* What technological channels, or alternate methods, do you use to communicate with parents and foster parent engagement? 
 
 **System Exploration Questions:**
-* How can you imagine Buddy being useful to you? User 1: the more parents are involved the better the community and school spirit is. If you have a connected group of parents that are invested in their children's education then the partnership between parents and school is strengthened and the children are benefited. 
+* How can you imagine Buddy being useful to you?
 * Are there any additional features that you would like to see in a platform like Buddy-Up?
-User 1: no not really, there seem to be a lot of features already. Maybe there are ways you could encourage high school parents to use it as well, e.g. parents of grade 7 children when they start their new school, or if a student joins the school in a later year level as well. 
 
 **Concept Specific Questions**
 Given that Buddy-Up is designed to boost parent engagement and mitigate loneliness, particularly in immigrant parents: 
 * Are there any current tools you know of that assist parents in mitigating loneliness or forming connections? 
-User 1: the school I work at has a welcome BBQ for new parents and then we have the class representatives who sometimes organise social events. Volunteering is a good way for parents to get involved but that’s only a few times a year. 
 * How do you think Buddy-Up could be used by yourself or other school staff members to improve parent engagement and communicate about events (e.g. Book Week or other events such as sports carnivals and music performances)?
-User 1: maybe it could be used for after-school sports, carpooling or finding volunteer coaches. Parents and sports staff could use it. 
-
 
 
 ## Themes and Quotes
