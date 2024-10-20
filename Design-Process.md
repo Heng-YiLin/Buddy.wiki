@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Conference poster & Promotional Material](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#conference-poster--promotional-material)
+1. [Conference Poster & Promotional Material](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#conference-poster--promotional-material)
 2. [Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#prototype) 
 3. [Summary](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#summary)
 4. [Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process#process)
