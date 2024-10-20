@@ -27,7 +27,7 @@ Our work is organised into different phases: research, design, prototyping, and 
 ### 3. Conceptual Design
    - [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
    - [Initial Conceptual Designs](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
-   - [Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
+   - [Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Change-of-requirements)
    - [Refined Conceptual Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
 
 ### 4. Prototype Design
