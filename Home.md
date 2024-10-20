@@ -15,32 +15,32 @@ Our work is organised into different phases: research, design, prototyping, and 
 ### Key Sections:
 
 ### 1. Design process overview
-   - [Design Process - An overview of the project's goals and design Process as well as a breakdown of the design process followed during the project.](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process)
-   - [Ethical consideration - an assessment of ethical risks, implications, and impacts, using the Ethics for Interaction Design framework to guide responsible design decisions and mitigate potential risks in the project's widespread adoption.](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations)
+   - [Design Process](https://github.com/Heng-YiLin/DECO3500/wiki/Design-Process) - An overview of the project's goals and design Process as well as a breakdown of the design process followed during the project.
+   - [Ethical Consideration](https://github.com/Heng-YiLin/DECO3500/wiki/Ethical-Considerations) - An assessment of ethical risks, implications, and impacts, using the Ethics for Interaction Design framework to guide responsible design decisions and mitigate potential risks in the project's widespread adoption.
    
 ### 2. Research
-   - [Literature reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
-   - [Existing solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)
+   - [Literature Reviews](https://github.com/Heng-YiLin/DECO3500/wiki/Addressing-Loneliness-in-Immigrant-Parenthood)
+   - [Existing Solutions](https://github.com/Heng-YiLin/DECO3500/wiki/Existing-Solutions)
    - [Interviews](https://github.com/Heng-YiLin/DECO3500/wiki/Congregated-Insights-from-Interviews)
    - [Observation](https://github.com/Heng-YiLin/DECO3500/wiki/Field-Observations)
    
 ### 3. Conceptual Design
-   - [Problem statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
-   - [Initial conceptual designs](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
+   - [Problem Statement](https://github.com/Heng-YiLin/DECO3500/wiki/Defining-our-Problem-Statement)
+   - [Initial Conceptual Designs](https://github.com/Heng-YiLin/DECO3500/wiki/Initial-Conceptual-Model-Design)
    - [Requirements](https://github.com/Heng-YiLin/DECO3500/wiki/Requirements)
-   - [Refined conceptual design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
+   - [Refined Conceptual Design](https://github.com/Heng-YiLin/DECO3500/wiki/Refined-Conceptual-Model-Design)
 
 ### 4. Prototype Design
-   - [Interaction workflow diagrams](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
-   - [User scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
-   - [Low-fidelity prototypes](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
-   - [High-Fidelity prototype](https://github.com/Heng-YiLin/DECO3500/wiki/High%E2%80%90fidelity-Prototype)
+   - [Interaction Workflow Diagram](https://github.com/Heng-YiLin/DECO3500/wiki/Interaction-Workflow-Diagram)
+   - [User Scenarios](https://github.com/Heng-YiLin/DECO3500/wiki/User-scenarios)
+   - [Low-Fidelity Prototypes](https://github.com/Heng-YiLin/DECO3500/wiki/Low%E2%80%90Fidelity-Prototype)
+   - [High-Fidelity Prototypes](https://github.com/Heng-YiLin/DECO3500/wiki/High%E2%80%90fidelity-Prototype)
 
 ### 5. Interactive Prototype
    - [Final Interactive Prototype](https://github.com/Heng-YiLin/DECO3500/wiki/Interactive-Prototype)
 
 ### 6. Stand-Ups
-   - [Stand up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
+   - [Stand-Up 1](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-1-Notes)
    - [Stand-Up 2](https://github.com/Heng-YiLin/DECO3500/wiki/Stand-Up-2-Notes)
 
 ---
