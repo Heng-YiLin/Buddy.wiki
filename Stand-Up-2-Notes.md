@@ -1,9 +1,8 @@
 ## Sprint Progress & Project State
-* Interviews conducted 
 * Research regarding applicable technologies 
 * Field observations conducted 
 * User scenarios written 
-* Initial requirements
+* Initial requirements defined
 * Initial mockups
 * Initial Figma designs 
 
