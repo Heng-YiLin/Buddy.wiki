@@ -1,4 +1,4 @@
-## Sprint Progress
+## Sprint Progress & Project State
 * Interviews conducted 
 * Research regarding applicable technologies 
 * Field observations conducted 
@@ -33,8 +33,8 @@
 
 
 ### Next Steps
-* Dummy data for 3 different events, e.g. orchestra performance, book week, start of term 4. 
+* Dummy data for 3 different events, e.g. orchestra performance, book week, the start of term 4. 
 * Test physical screen - write something in the application and it appears at different times to evaluate that aspect. (they imagine they're at the school since we can't actually test in a school)
 * Does the buddy-up actually foster connection? (second priority)   
-* Evaluation plan --> dev
-* Classroom and parents and location then social connection (how they find a buddy) 
+* Evaluation plan --> prototype development 
+* Investigation into classroom and parents and location and how this facilitates social connection (how they find a buddy) 
